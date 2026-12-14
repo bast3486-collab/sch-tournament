@@ -1,0 +1,5581 @@
+{
+ "updatedAt": "2026-12-14T14:42:19.542Z",
+ "deezerArtist": 162665,
+ "appleArtist": 252981331,
+ "musicbrainzArtist": "070a4a70-705b-41ba-a30a-cac559c781f8",
+ "total": 305,
+ "withPreview": 228,
+ "tracks": [
+  {
+   "id": "dz4457415152",
+   "title": "Romanée-Conti",
+   "artist": "SCH",
+   "album": "Romanée-Conti",
+   "albumType": "single",
+   "releaseDate": "2026-12-10",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/3074a9089c8f4a15e830b947ebba3ff6/250x250-000000-80-0-0.jpg",
+   "deezerId": 4457415152,
+   "appleId": 6842375648,
+   "mbid": "5b5da98b-7801-40a2-b69b-dbe3f2224833",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/a5/53/93a55327-956a-a87e-d07b-66e1681fe3bb/mzaf_17811839446968038393.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz4405895621",
+   "title": "6.35",
+   "artist": "SDM (avec SCH)",
+   "album": "6.35",
+   "albumType": "collab",
+   "releaseDate": "2026-11-12",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/6fbcac43aeb93c95ae60aa652145caeb/250x250-000000-80-0-0.jpg",
+   "deezerId": 4405895621,
+   "appleId": null,
+   "mbid": "459aa9ce-cf68-4ce0-9747-b41b78221fbc",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz4362540411",
+   "title": "Précipices",
+   "artist": "SCH",
+   "album": "Précipices & Professionnels",
+   "albumType": "single",
+   "releaseDate": "2026-10-22",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94eb47dd221ad81bc58161edff6c9be3/250x250-000000-80-0-0.jpg",
+   "deezerId": 4362540411,
+   "appleId": 6822787532,
+   "mbid": "0dee6633-36c4-402d-9f8e-9e031b5b7adf",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/5c/c3/eb5cc351-427a-a861-9de1-6b2a20a9b68d/mzaf_17908122590525704544.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz4362540421",
+   "title": "Professionnels",
+   "artist": "SCH",
+   "album": "Précipices & Professionnels",
+   "albumType": "single",
+   "releaseDate": "2026-10-22",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/94eb47dd221ad81bc58161edff6c9be3/250x250-000000-80-0-0.jpg",
+   "deezerId": 4362540421,
+   "appleId": 6822787533,
+   "mbid": "54c9bb20-dfe0-4c89-8070-0a56e5a758f1",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/97/21/3e972155-0a93-b947-27e9-7e53adde9237/mzaf_12015880109576415545.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3584939791",
+   "title": "Train Mistral",
+   "artist": "SCH",
+   "album": "Train Mistral",
+   "albumType": "single",
+   "releaseDate": "2025-10-09",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ebb01fe09afef7387e78fdf22918e2cb/250x250-000000-80-0-0.jpg",
+   "deezerId": 3584939791,
+   "appleId": 1843461447,
+   "mbid": "323d0dcc-137c-48fe-a379-22d4cc04bb11",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/d6/dd/77d6dd05-b872-21d3-fb13-83842f474734/mzaf_4229735806645545816.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3579969261",
+   "title": "Poursuite",
+   "artist": "GP Explorer (avec SCH)",
+   "album": "Poursuite",
+   "albumType": "collab",
+   "releaseDate": "2025-10-02",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dbf14ae8f17fe5f6779eb3ec18dd1aa/250x250-000000-80-0-0.jpg",
+   "deezerId": 3579969261,
+   "appleId": 1842339457,
+   "mbid": "15865392-ae15-4e8f-94ca-e9b6290cb3a0",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/59/f8/0059f886-0c05-1451-cc34-ed8591244c01/mzaf_14467627696428943439.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3577751921",
+   "title": "PITLANE (Bonus)",
+   "artist": "GP Explorer (avec SCH)",
+   "album": "PITLANE (Bonus)",
+   "albumType": "collab",
+   "releaseDate": "2025-10-01",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/8dbf14ae8f17fe5f6779eb3ec18dd1aa/250x250-000000-80-0-0.jpg",
+   "deezerId": 3577751921,
+   "appleId": null,
+   "mbid": null,
+   "sources": [
+    "deezer"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz3538842341",
+   "title": "Un monde à l'autre",
+   "artist": "GP Explorer (avec SCH)",
+   "album": "Un monde à l'autre",
+   "albumType": "collab",
+   "releaseDate": "2025-09-11",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b145cecf32cc3d22c251ff0e994b912b/250x250-000000-80-0-0.jpg",
+   "deezerId": 3538842341,
+   "appleId": 1837656047,
+   "mbid": "dd5c7a7a-223a-4d0d-b110-5b19877a2583",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/c3/83/18c3835d-af0f-4077-b2e0-ddbaa83babdf/mzaf_7762825014462170137.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3433988911",
+   "title": "Saint Laurent",
+   "artist": "Oboy (avec SCH)",
+   "album": "Saint Laurent",
+   "albumType": "collab",
+   "releaseDate": "2025-07-04",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9283298c83799f6a827f57c1e647326d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3433988911,
+   "appleId": 1823191942,
+   "mbid": "9812c0fd-c08f-4c26-b3dc-70415fe1e0d3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/09/57/27/0957272b-92b0-ce60-b505-428a67cede94/mzaf_2930728935928588690.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3370749681",
+   "title": "Le poison",
+   "artist": "Zamdane (avec SCH)",
+   "album": "Le poison",
+   "albumType": "collab",
+   "releaseDate": "2025-05-22",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/255531e3ca69559e558989e30687be9d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3370749681,
+   "appleId": 1814875281,
+   "mbid": "4e8e6ccf-558e-44a8-b4a3-5896864d9ee4",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/5c/6c/615c6c62-1539-625c-c006-e06f898376d6/mzaf_17742452788579871066.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3149034591",
+   "title": "Hells Angels (Bonus)",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem (Bonus)",
+   "albumType": "album",
+   "releaseDate": "2024-12-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3149034591,
+   "appleId": 1784753368,
+   "mbid": "860eb148-3e3b-4a0e-bf49-b5a2bc2198e4",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/1a/1b/f81a1b17-cdab-0e50-8387-4310b45a0ea8/mzaf_3989142052875574690.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998181",
+   "title": "Intro - Ego Sum",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998181,
+   "appleId": 1775954133,
+   "mbid": "2e3b3dfc-77dc-4a72-afc2-20469188143f",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/6f/4c/da6f4cfa-dbea-6363-f116-d00f7a6b8ea4/mzaf_11443545421730513278.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998191",
+   "title": "Stigmates",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998191,
+   "appleId": 1775954138,
+   "mbid": "7d9682e3-e015-47a4-96bf-5cef7ae6ab59",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a1/ac/9a/a1ac9aa6-39c6-9c52-d22f-b1ad65761d77/mzaf_11062058220536643231.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998201",
+   "title": "Le taulier",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998201,
+   "appleId": 1775954140,
+   "mbid": "9896dd04-0204-4064-bd62-b738d0020bfa",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/47/53/ca47537a-b9a8-55d1-c37d-3e7cbe330a6c/mzaf_16976177738007281197.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998211",
+   "title": "Dans la tête",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998211,
+   "appleId": 1775954141,
+   "mbid": "ade3dec8-2bf4-4f0f-9ae0-87290d5fb311",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/7b/3b/987b3b80-552d-e25a-e6d0-320836c1db94/mzaf_294729827642322076.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998221",
+   "title": "Interlude - Avversita",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998221,
+   "appleId": 1775954142,
+   "mbid": "1175d2c6-8e4a-4d90-9fba-132f6af3c2f6",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/1a/b4/cc1ab45c-0971-0abd-5642-d52be7cc1099/mzaf_5930624951579260557.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998231",
+   "title": "Miroirs",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998231,
+   "appleId": 1775954144,
+   "mbid": "223ceabb-34f8-4063-ae1c-bc63699e5ec3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/84/a8/f3/84a8f38b-47a8-b312-db1d-03d9954fa714/mzaf_16979658597374668195.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998241",
+   "title": "Deux mille",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998241,
+   "appleId": 1775954145,
+   "mbid": "800e0675-1f21-4182-aebb-dd80455260ed",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/75/46/867546ac-b0d0-198f-9eee-066d604933df/mzaf_9076036229102098762.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998251",
+   "title": "Soldi famiglia",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998251,
+   "appleId": 1775954147,
+   "mbid": "17497020-21a5-4042-b7a3-cdf20b6df4ba",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/29/04/852904e0-1abc-304f-a575-6c230e2de851/mzaf_17811449519641974170.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998261",
+   "title": "Multirécidiviste",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998261,
+   "appleId": 1775954148,
+   "mbid": "c2686832-650e-4ccf-b3b4-f81a1360ac35",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/3b/53/6f3b5372-84f4-ab24-8d78-e6aacfd73b2f/mzaf_17720725184117663457.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998271",
+   "title": "D’hier à aujourd’hui",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998271,
+   "appleId": 1775954629,
+   "mbid": "3a4e7ec9-e0ab-4a9c-8801-7f6891ebf06f",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/e3/ec/5fe3ec4c-9960-b06e-b4e3-a08ff0c2e12e/mzaf_583278949897322859.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998281",
+   "title": "Rose noire",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998281,
+   "appleId": 1775954630,
+   "mbid": "af7ba597-537c-4162-9185-2c913a5dfb90",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/b8/71/f5b87147-5a87-0c24-6121-18e23afaba97/mzaf_6803919610136335375.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998291",
+   "title": "02:00",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998291,
+   "appleId": 1775954631,
+   "mbid": "23c8a9b5-dd93-424a-979d-e3a1007658b2",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/0f/f6/720ff63d-3128-6137-7a23-693c8396e68a/mzaf_7143771659329146865.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998301",
+   "title": "La pluie",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998301,
+   "appleId": 1775954632,
+   "mbid": "3cc66703-69d0-43ab-9fb7-a92961f1f08f",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/5c/05/8f5c0520-70de-b198-959f-fc95d5c1b7c2/mzaf_7837427470350575196.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998311",
+   "title": "Anamnèse",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998311,
+   "appleId": 1775954633,
+   "mbid": "97c3803a-fc72-41dc-af60-93ce1caeb98d",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/66/83/ab6683fb-caa8-b426-3087-6faea3e0d894/mzaf_15046893763502889082.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998321",
+   "title": "Quartiers nord",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998321,
+   "appleId": 1775954634,
+   "mbid": "898820e0-410b-4933-9f1b-dad09c7b8842",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/71/dd/9f71dd05-8877-374b-03a6-b4407e23d815/mzaf_11913945114707294719.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998331",
+   "title": "Interlude - Jour d’octobre",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998331,
+   "appleId": 1775954635,
+   "mbid": "7696dcda-daa6-4626-8110-c8361a6cc467",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/b5/d3/70b5d39f-ec68-797f-f00f-7ec0ed6e18ab/mzaf_12836783028487868866.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998341",
+   "title": "Missiles",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998341,
+   "appleId": 1775954639,
+   "mbid": "1761a510-eeed-4870-aad7-864a96c8ac1d",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/a9/08/4ca908b7-4eff-5ca1-13cb-e13eb9afaf9b/mzaf_12107359826604462210.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz3126998351",
+   "title": "Lumière blanche (Ad Finem)",
+   "artist": "SCH",
+   "album": "JVLIVS III : Ad Finem",
+   "albumType": "album",
+   "releaseDate": "2024-12-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/f38a9942047361e6eaeb78ddde0eac0d/250x250-000000-80-0-0.jpg",
+   "deezerId": 3126998351,
+   "appleId": 1775954643,
+   "mbid": "9362aa02-b593-4498-b713-85dc172cb074",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/e0/09/e3e009a5-4006-361e-8ee6-222368038d97/mzaf_3714840374542507837.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1771766392",
+   "title": "Bande organisée 2 (feat. SCH, Kofs, JUL, Alonzo, Naps, Soso Maness, Elams, Solda & Houari)",
+   "artist": "13 Organisé",
+   "album": "Bande organisée 2 (feat. SCH, Kofs, JUL, Alonzo, Naps, Soso Maness, Elams, Solda & Houari)",
+   "albumType": "collab",
+   "releaseDate": "2024-08-15",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/11/be/65/11be65eb-bbbd-8d73-bd0d-6b164ab9464a/cover.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1771766392,
+   "mbid": "47fd5709-f7fa-44b5-9e78-19cbbc9f20ae",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/77/bf/6577bfd0-dd38-7759-7a35-1ed4b6c028b0/mzaf_3913442026663905175.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1751336868",
+   "title": "Juste une minute (feat. Alonzo, Josman & SCH)",
+   "artist": "ZEG P",
+   "album": "Juste une minute (feat. Alonzo, Josman & SCH)",
+   "albumType": "collab",
+   "releaseDate": "2024-06-21",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a2/fb/5a/a2fb5a96-44f4-92b8-017a-aead17a5118c/cover.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1751336868,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/ef/aa/8eefaa57-cac2-db00-d6d7-c0db14536152/mzaf_3575772578504221491.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2854442492",
+   "title": "CEO (Bonus)",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio (Bonus)",
+   "albumType": "album",
+   "releaseDate": "2024-06-20",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2854442492,
+   "appleId": 1752658725,
+   "mbid": "a5313acb-9420-45e8-9510-d1e3f517dacc",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/20/9a/19209a0d-d05d-8388-c075-5b99d18ed524/mzaf_11726105027973156594.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2854442502",
+   "title": "Adorable (Bonus)",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio (Bonus)",
+   "albumType": "album",
+   "releaseDate": "2024-06-20",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2854442502,
+   "appleId": 1752658728,
+   "mbid": "a8f09fc9-63a5-445c-b0e1-872342237c93",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/29/1d/64291da5-036e-77b3-49cc-5409d4e5d304/mzaf_11447461187236508137.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823735952",
+   "title": "Le baptême",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823735952,
+   "appleId": 1745366923,
+   "mbid": "778ec969-5a0a-4f52-bc24-dac03200f18e",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/e2/98/7ae29896-5526-cffd-d391-2e3d607b662e/mzaf_6860363400139082550.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823735962",
+   "title": "Prequel",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823735962,
+   "appleId": 1745367140,
+   "mbid": "9d022346-e1d5-49f5-8109-fbdc1e568254",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/d5/8b/e8d58b84-b42d-64f3-dcf2-a9199a645f73/mzaf_11509145840495347198.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823735972",
+   "title": "Crois-moi",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823735972,
+   "appleId": 1745367148,
+   "mbid": "a6bd3221-99c5-4e9a-a7bb-2df2add51052",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/f6/63/85f663dc-5de7-3d47-dc6a-4b5871ed27a1/mzaf_18346614180162176762.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823735982",
+   "title": "Garcimore",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823735982,
+   "appleId": 1745367152,
+   "mbid": "1d0e32e5-0d56-447f-9d77-d362aa0d19eb",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/63/ec/3e63ec5f-ae24-4a5c-075f-2eb4215df4fc/mzaf_810739243808584951.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823735992",
+   "title": "La recette",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823735992,
+   "appleId": 1745367155,
+   "mbid": "1bd0e5ab-8255-4b2a-8af7-668c27c171f0",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/be/c1/54bec1dd-1e87-a959-8371-07a568c8169d/mzaf_6248717084798366497.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736002",
+   "title": "Cannelloni",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736002,
+   "appleId": 1745367156,
+   "mbid": "cc4ca1be-b61a-4d1f-b138-17d30a892a5b",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cf/b8/08/cfb808fc-b9ac-faa7-7fe7-9798a40ee76c/mzaf_7510510472328917448.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736012",
+   "title": "Les hommes aux yeux noirs",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736012,
+   "appleId": 1745367159,
+   "mbid": "17b3b0ee-75b9-40c6-976b-9b4246877548",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/1e/b3/911eb37b-e25c-0a87-28e3-ea3fafefb7ab/mzaf_7954421777560911013.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736022",
+   "title": "Quoi",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736022,
+   "appleId": 1745367162,
+   "mbid": "57372477-86f6-4dc7-b96e-a419e00b5dfb",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/e9/42/72e942cb-a2e8-2a29-a864-3480a3b3e9d6/mzaf_17098159381270289090.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736032",
+   "title": "Beaux-arts",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736032,
+   "appleId": 1745367413,
+   "mbid": "23a098a6-60b9-4001-9de4-1d85cfe4cb67",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/fe/b0/d2feb00b-f31f-aeb6-7495-c716add42fc2/mzaf_16554609701769240669.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736042",
+   "title": "La renaissance",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736042,
+   "appleId": 1745367416,
+   "mbid": "44477d99-6706-4bfc-b236-a8ffbac05543",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/96/5e/c8965eef-d99c-f39e-9d2f-4f376c018ce0/mzaf_15934715071604958893.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736052",
+   "title": "Balafres",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736052,
+   "appleId": 1745367425,
+   "mbid": "63de8b42-28b0-4116-9eb4-1be692634d87",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/25/d5/6f25d5f0-05e7-b934-2bb3-c5b74c07d162/mzaf_16333045095720517529.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736062",
+   "title": "Gris",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736062,
+   "appleId": 1745367430,
+   "mbid": "6c8097cd-ee54-4f6d-956b-9c928b46c4e3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/0a/6a/540a6a57-ac97-9c5d-a270-78db30b47ae8/mzaf_1971547553872357913.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736072",
+   "title": "Ciel bleu",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736072,
+   "appleId": 1745367431,
+   "mbid": "1bd3a1ec-427a-459e-897c-2423f4513cdc",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/cb/c7/70cbc740-523c-d195-339f-357025ccb339/mzaf_5568861739634728144.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736082",
+   "title": "Jimmy Twice",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736082,
+   "appleId": 1745367432,
+   "mbid": "189b2db9-dbbb-429a-9217-b1426764de3a",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/85/1b/27851b01-d31d-760e-f35d-1da3aa2bbc08/mzaf_3340508313564225958.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736092",
+   "title": "Hells Kitchen",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736092,
+   "appleId": 1745367621,
+   "mbid": "6b25d0fb-ed23-4bfe-9094-4e8d5f97db52",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/8a/1b/688a1b61-1c40-6bc3-ba77-c3241203a530/mzaf_2183800631173750786.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736102",
+   "title": "L'Opinel",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736102,
+   "appleId": 1745367624,
+   "mbid": "03050e1b-fb24-4015-86c8-3bc58af08b42",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/18/76/4d1876e8-5482-109b-4f87-38de74f9bea5/mzaf_18342403471724769979.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736112",
+   "title": "Calabre",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736112,
+   "appleId": 1745367629,
+   "mbid": "ab9c0e0c-4a5e-4df0-883f-fba85a5ab990",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/6b/97/4b6b9776-aec4-1ee2-ca87-519b049f9615/mzaf_611869705028633287.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2823736122",
+   "title": "Batterie vide",
+   "artist": "SCH",
+   "album": "JVLIVS Prequel : Giulio",
+   "albumType": "album",
+   "releaseDate": "2024-05-31",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9263e483ff289dbd7800b7094297430/250x250-000000-80-0-0.jpg",
+   "deezerId": 2823736122,
+   "appleId": 1745367635,
+   "mbid": "81266d09-cdfb-4b2e-a381-e91adf308b88",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/63/34/306334bc-63d7-75b9-dcad-5fec4a0cf783/mzaf_461268282891361232.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2659387862",
+   "title": "La vie de star",
+   "artist": "Werenoi (avec SCH)",
+   "album": "La vie de star",
+   "albumType": "collab",
+   "releaseDate": "2024-02-15",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/36d98d27fa666bcd9b4fbef1ba2045f3/250x250-000000-80-0-0.jpg",
+   "deezerId": 2659387862,
+   "appleId": null,
+   "mbid": "473e1adc-74fc-4ec5-9170-8826640de609",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "ap1727294948",
+   "title": "Tiki Taka (feat. SCH)",
+   "artist": "Soolking",
+   "album": "Tiki Taka (feat. SCH)",
+   "albumType": "collab",
+   "releaseDate": "2024-02-01",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/58/cd/4a/58cd4a6a-a77a-ba37-f557-2c894212cadd/24UMGIM06576.rgb.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1727294948,
+   "mbid": "c3d99642-437d-4ae2-bb3d-80450f6e3ad6",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/d3/97/44d397ea-39a7-830a-1687-3529a9736ea4/mzaf_18310792941424279022.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2620712912",
+   "title": "Le trio ternura",
+   "artist": "Jul (avec SCH)",
+   "album": "Le trio ternura",
+   "albumType": "collab",
+   "releaseDate": "2024-01-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/17a6ae125f40d53fc0e4d8b8f7eaf1ed/250x250-000000-80-0-0.jpg",
+   "deezerId": 2620712912,
+   "appleId": null,
+   "mbid": "c9925af4-9736-4cae-b8c8-d971fd6cbbe2",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz2606794022",
+   "title": "POISON",
+   "artist": "Dospunto (avec SCH)",
+   "album": "POISON",
+   "albumType": "collab",
+   "releaseDate": "2024-01-11",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7383fa6651e89c394fbf1c91478e65a4/250x250-000000-80-0-0.jpg",
+   "deezerId": 2606794022,
+   "appleId": 1724065465,
+   "mbid": "13ecb511-fa99-41e0-8e50-2643146c1054",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f0/da/c4/f0dac4fb-dec8-5c5f-8aa7-c7a91f492035/mzaf_17842054046940389809.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2458333545",
+   "title": "Magot",
+   "artist": "Werenoi (avec SCH)",
+   "album": "Magot",
+   "albumType": "collab",
+   "releaseDate": "2023-09-21",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/efbb04d11cfb71a65bb82c6e2c0e2412/250x250-000000-80-0-0.jpg",
+   "deezerId": 2458333545,
+   "appleId": null,
+   "mbid": "e21832d9-11ff-4431-bfda-e3ca8a6be16b",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "ap1693250931",
+   "title": "Swag Out",
+   "artist": "diggersonly.ent, SCH & BigO Siimp",
+   "album": "D.O.E",
+   "albumType": "collab",
+   "releaseDate": "2023-07-12",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/29/e9/d429e93d-2d51-5ffb-2ffb-1e4eccc6ca93/b4a1a12a-f118-494f-abc4-88f54dc3a52a.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1693250931,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/39/c5/b4/39c5b423-53e4-06b3-ef98-174a82b2a4a9/mzaf_6173989960211942767.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1692549662",
+   "title": "Extendo",
+   "artist": "Vladimir Cauchemar, SCH & Unknown T",
+   "album": "Extendo",
+   "albumType": "collab",
+   "releaseDate": "2023-06-23",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/83/1b/9c/831b9c40-ac60-7285-d4b1-3e6d76c910e0/23UMGIM68182.rgb.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1692549662,
+   "mbid": "202310c8-8cc4-427e-a395-9067f5e6c083",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/04/f3/d2/04f3d233-943a-3211-7b33-19bd64a05eb0/mzaf_16604079747208942634.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1710743887",
+   "title": "Chiens Fantômes (feat. Akhenaton & SCH)",
+   "artist": "Chroniques de Mars 3",
+   "album": "Chiens Fantômes (feat. Akhenaton & SCH)",
+   "albumType": "collab",
+   "releaseDate": "2023-06-16",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/63/4e/e7/634ee7ce-2c52-99a0-acb3-769d2489b92c/4050538996180.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1710743887,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/70/4a/d1/704ad1de-ef9e-7f13-699f-b36abd541e51/mzaf_5339736242358493703.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2294531155",
+   "title": "Comme Avant",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2023-05-24",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2294531155,
+   "appleId": 1688498707,
+   "mbid": "9b695034-d0b1-44f8-8169-86bd34e425e8",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/5e/53/115e5387-6776-82a5-14e1-8252ffc7a1a5/mzaf_10795028929239060683.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2294531165",
+   "title": "Madre Mia (feat. Morad)",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2023-05-24",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2294531165,
+   "appleId": 1688498711,
+   "mbid": "06ddfd3b-074c-4d07-a4d2-ca753de5fa54",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/52/3d/2a523d6c-997b-ec78-c475-9eb910a39913/mzaf_11747777761150080254.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2294531175",
+   "title": "King",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2023-05-24",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2294531175,
+   "appleId": 1688498714,
+   "mbid": "319d1e3a-5c57-4c3c-b095-62b7a267a0d7",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/6b/4d/076b4de5-8e84-1c56-5c8d-47545a690a9f/mzaf_12341949935253366612.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2294531185",
+   "title": "Dernière ligne droite (feat. Laylow)",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2023-05-24",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2294531185,
+   "appleId": 1688498986,
+   "mbid": "bdb793d2-e47c-41a8-ba14-536be76a0791",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/b5/0d/6fb50d1b-ba65-9eb7-a835-019d7e1f8da5/mzaf_7907840168244404192.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838217",
+   "title": "Magnum",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838217,
+   "appleId": 1654489350,
+   "mbid": "2ccab3b9-d571-43b5-8077-f560e1678361",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/af/51/34/af5134c6-e378-a1d9-81a5-8af26b62104a/mzaf_273392528420332904.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838227",
+   "title": "LIF",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838227,
+   "appleId": 1654489353,
+   "mbid": "26932e8c-25c7-4a9a-9019-39ebae6d203b",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ee/ba/dc/eebadc9e-1d49-3e16-1d1d-a9353118a094/mzaf_1330714549229561919.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838237",
+   "title": "Niobe",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838237,
+   "appleId": 1654489360,
+   "mbid": "292151bb-3bea-4267-941a-76ab7a747811",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/8d/e5/a28de5c5-a0f6-f0bc-7059-5f41c81d8180/mzaf_15738790039894725134.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838247",
+   "title": "Marginaux (feat. Dinos)",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838247,
+   "appleId": 1654489518,
+   "mbid": "c4d79927-9a36-4d0a-a4df-0a41b8d682af",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/a5/3a/a0a53a9e-fac7-916b-fc4f-7632428fe7fd/mzaf_15354263831545044347.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838257",
+   "title": "Offshore",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838257,
+   "appleId": 1654489521,
+   "mbid": "279a9f10-cf17-48be-863e-bd9b7e002ecf",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/11/a0/5211a0b8-1044-a0c1-b520-ae84a3b72c89/mzaf_14861824763802556590.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838267",
+   "title": "Autobahn",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838267,
+   "appleId": 1654489523,
+   "mbid": "f99e4ca8-9f22-4642-afe5-dfdfa023cb4c",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/c6/3c/8bc63c25-2b50-2e5d-253f-2bee622c23b5/mzaf_2322237369613713090.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838277",
+   "title": "Vivienne Westwood",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838277,
+   "appleId": 1654489525,
+   "mbid": "6d4d2b9b-29f5-433d-8b57-61a67b55a061",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/ff/65/ccff6519-3c55-e2f4-e1db-605999f820cd/mzaf_3712641631826728127.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838287",
+   "title": "Transmission Automatique (feat. So La Lune)",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838287,
+   "appleId": 1654489528,
+   "mbid": "b810db98-5dfa-455d-905d-9f5116372ad2",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/d0/fb/2cd0fb09-5aa6-3914-5109-0a30e1e191dc/mzaf_10805535393212892361.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838297",
+   "title": "Blue Bahamas",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838297,
+   "appleId": 1654489742,
+   "mbid": "190062f6-5e30-4c30-80c3-606bcefea375",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/6c/02/e06c0279-6201-b38a-d4cb-eccacffd96ec/mzaf_14023917516830215783.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838307",
+   "title": "Lilou Dallas",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838307,
+   "appleId": 1654489745,
+   "mbid": "00421cdd-1b67-477e-8daf-e78b8187f4ff",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/ed/9b/40ed9b5e-a774-e8ca-ee94-7edbce2f293f/mzaf_5462170729098074200.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838317",
+   "title": "83K",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838317,
+   "appleId": 1654489749,
+   "mbid": "71511124-5dcc-4c94-89cd-f3489f8dbe02",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/c8/f3/d8c8f319-d2e8-d561-007a-235097590255/mzaf_365160346981813610.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838327",
+   "title": "Cœur de môme",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838327,
+   "appleId": 1654489750,
+   "mbid": "87784701-5d2c-4cb9-88cc-6cecca303fc3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/dd/e6/e5dde68b-daa4-ddb9-880d-dd99f06ff245/mzaf_8660622321861400464.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838337",
+   "title": "Blanc Bleu",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838337,
+   "appleId": 1654489755,
+   "mbid": "08f8916c-6b23-43c0-a926-ef80a3826d2a",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/e9/a7/19e9a7af-8882-b9b2-c9ae-d4e0ba9ce3ae/mzaf_1147940350744173190.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2019838347",
+   "title": "Actes",
+   "artist": "SCH",
+   "album": "Autobahn",
+   "albumType": "album",
+   "releaseDate": "2022-11-18",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4fa788b638e0fef59bfb91a07684c968/250x250-000000-80-0-0.jpg",
+   "deezerId": 2019838347,
+   "appleId": 1654489789,
+   "mbid": "7cacd77c-ecca-49c3-bdcc-1608639d7fdb",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6a/c1/46/6ac146cc-3ecd-0d15-a9b3-db3468dc430d/mzaf_2059811937097268823.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1797023467",
+   "title": "FADE UP",
+   "artist": "Zeg P (avec SCH)",
+   "album": "FADE UP",
+   "albumType": "collab",
+   "releaseDate": "2022-06-24",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/93f0bdda9bbdc9e89e68ae8272e43dfe/250x250-000000-80-0-0.jpg",
+   "deezerId": 1797023467,
+   "appleId": 1630845277,
+   "mbid": "91631495-988b-4eda-aeda-425f6ed705fd",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/e9/ff/d1e9ffff-c6f6-a7ef-f521-16970cf3cd58/mzaf_306791753660296881.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1793178657",
+   "title": "Dreamlife",
+   "artist": "Naps (avec SCH)",
+   "album": "Dreamlife",
+   "albumType": "collab",
+   "releaseDate": "2022-06-16",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ff2c6497dda64f57b3ebc604fab5ca95/250x250-000000-80-0-0.jpg",
+   "deezerId": 1793178657,
+   "appleId": null,
+   "mbid": "1e47be96-22c7-41e5-9fe2-e2a4b10fa010",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "ap1627722137",
+   "title": "Layla",
+   "artist": "DJ Robin & Schürze",
+   "album": "Layla",
+   "albumType": "collab",
+   "releaseDate": "2022-03-25",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f5/a4/6d/f5a46d9e-5532-3174-b772-3d19261d7fc8/22UMGIM60850.rgb.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1627722137,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/d3/7a/3cd37a2f-1306-1e5d-1d4e-696551f5ae5d/mzaf_14792029121769662875.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1740717120",
+   "title": "Bye Felicia",
+   "artist": "Mike Teezy & !sch",
+   "album": "Pressure",
+   "albumType": "collab",
+   "releaseDate": "2022-01-07",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/d1/f5/5bd1f54f-e340-6048-8ef7-d2e12094be59/859744804005.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1740717120,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0e/b2/39/0eb23997-76eb-4fc3-4a4b-0ace6e75bd96/mzaf_11270740056143958944.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1740717108",
+   "title": "Pressure",
+   "artist": "Mike Teezy & !sch",
+   "album": "Pressure",
+   "albumType": "collab",
+   "releaseDate": "2022-01-07",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/d1/f5/5bd1f54f-e340-6048-8ef7-d2e12094be59/859744804005.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1740717108,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/16/a6/9c16a68a-4ace-477c-a496-98c521b30fb4/mzaf_1245369875097341624.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1740717110",
+   "title": "On a Stretcher",
+   "artist": "Mike Teezy & !sch",
+   "album": "Pressure",
+   "albumType": "collab",
+   "releaseDate": "2022-01-07",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/d1/f5/5bd1f54f-e340-6048-8ef7-d2e12094be59/859744804005.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1740717110,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/ce/02/2ace0264-c147-0680-09b1-5dd467ed8f7a/mzaf_16801151173319047287.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1740717116",
+   "title": "Diamond",
+   "artist": "Mike Teezy & !sch",
+   "album": "Pressure",
+   "albumType": "collab",
+   "releaseDate": "2022-01-07",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5b/d1/f5/5bd1f54f-e340-6048-8ef7-d2e12094be59/859744804005.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1740717116,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6f/be/db/6fbedbe2-cd54-a904-c444-6f6ae791076a/mzaf_15899305564704786110.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1547289612",
+   "title": "Incontrolables",
+   "artist": "PLK (avec SCH)",
+   "album": "Incontrolables",
+   "albumType": "collab",
+   "releaseDate": "2021-11-11",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/1e94c0446be26af54496cee73036ed28/250x250-000000-80-0-0.jpg",
+   "deezerId": 1547289612,
+   "appleId": 1627499746,
+   "mbid": "278fc923-5fe4-47f6-a2d7-4f0f83420294",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/84/ee/c0/84eec0be-8a61-0399-b7f8-795fdd9bcde7/mzaf_14565402017681841699.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1536490602",
+   "title": "C'est pas un film",
+   "artist": "Sofiane (avec SCH)",
+   "album": "C'est pas un film",
+   "albumType": "collab",
+   "releaseDate": "2021-11-04",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33aabba2d0f45a4fe37ac3a7642641be/250x250-000000-80-0-0.jpg",
+   "deezerId": 1536490602,
+   "appleId": null,
+   "mbid": "dfd84b2d-09ce-4cb5-9152-cb28c60dc896",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz1536490912",
+   "title": "Légendaire",
+   "artist": "Jul (avec SCH)",
+   "album": "Légendaire",
+   "albumType": "collab",
+   "releaseDate": "2021-11-04",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33aabba2d0f45a4fe37ac3a7642641be/250x250-000000-80-0-0.jpg",
+   "deezerId": 1536490912,
+   "appleId": null,
+   "mbid": "7861c0a2-b91c-4d62-8651-81a96cfebca9",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz1536491052",
+   "title": "Le classico organisé",
+   "artist": "Koba LaD (avec SCH)",
+   "album": "Le classico organisé",
+   "albumType": "collab",
+   "releaseDate": "2021-11-04",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/33aabba2d0f45a4fe37ac3a7642641be/250x250-000000-80-0-0.jpg",
+   "deezerId": 1536491052,
+   "appleId": null,
+   "mbid": "8469d23e-0940-46d1-90cb-b71df50f480d",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz1480707822",
+   "title": "Planète Mars 2021 (feat. Jul, SCH & Alonzo)",
+   "artist": "Soprano",
+   "album": "Chasseur d'étoiles",
+   "albumType": "collab",
+   "releaseDate": "2021-09-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/cf380f0e8e6808df9c73ae0ba6418a53/250x250-000000-80-0-0.jpg",
+   "deezerId": 1480707822,
+   "appleId": 1579068648,
+   "mbid": "383db2cc-53a3-4c45-a89b-2efb89fb8a1a",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2c/7e/af/2c7eafd4-0a93-6f0d-dc8d-190d5d545559/mzaf_7187541225599694498.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz4305096932",
+   "title": "Diamant",
+   "artist": "DJ Quick (avec SCH)",
+   "album": "Diamant",
+   "albumType": "collab",
+   "releaseDate": "2021-06-09",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/aab4e5e4e120dbbdad98d120a5eab1fb/250x250-000000-80-0-0.jpg",
+   "deezerId": 4305096932,
+   "appleId": 6802695565,
+   "mbid": "2d6f75f8-1da1-465c-88cb-57fba7c728e5",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/78/fa/3178fab8-6ebb-f40a-d78a-00195957c383/mzaf_9669972789862488358.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1368967262",
+   "title": "Les derniers marioles (feat. SCH)",
+   "artist": "Soso Maness",
+   "album": "Les derniers marioles (feat. SCH)",
+   "albumType": "collab",
+   "releaseDate": "2021-05-21",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7e57ff7f3a3a47d9942e675722ef5076/250x250-000000-80-0-0.jpg",
+   "deezerId": 1368967262,
+   "appleId": null,
+   "mbid": "eb18694c-b66a-4ea7-aa27-c960c43ab545",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "ap1567229681",
+   "title": "Sapapaya (feat. SCH & Jul)",
+   "artist": "L'Algérino",
+   "album": "Sapapaya (feat. SCH & Jul)",
+   "albumType": "collab",
+   "releaseDate": "2021-05-14",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/8a/2f/65/8a2f656c-eb71-039f-1e7c-5f719f231578/21UMGIM23859.rgb.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1567229681,
+   "mbid": "12cb237c-64dc-4d05-bb2a-cfa29e85ce09",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/69/33/ff693370-f17e-1286-3a6c-b13bf2a05c35/mzaf_2221311961990529057.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1561195715",
+   "title": "GJS (feat. Jul & SCH)",
+   "artist": "GIMS",
+   "album": "GJS (feat. Jul & SCH)",
+   "albumType": "collab",
+   "releaseDate": "2021-04-04",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/22/fa/63/22fa63d0-3636-c8ee-3f37-2c8bedac5fbb/886449207312.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1561195715,
+   "mbid": "affa59f9-a38c-4b7c-af4c-2936d80683f9",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/93/a9/8093a9e4-6fa7-7765-9304-302fb707b750/mzaf_15959742141471719571.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458042",
+   "title": "Gibraltar",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458042,
+   "appleId": 1556048885,
+   "mbid": "55018b8f-33bb-42fe-9ad0-543add9f1457",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/30/31/c33031fc-1143-186b-bafc-dd8ff6a242c0/mzaf_11903651638721836804.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458052",
+   "title": "Marché noir",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458052,
+   "appleId": 1556049007,
+   "mbid": "359bb941-845d-42e2-b0ab-84aaadef30bc",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/ed/74/4eed7411-0a84-ec59-0e2e-c5e96a4f629b/mzaf_16641497146956726451.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458062",
+   "title": "Fournaise",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458062,
+   "appleId": 1556049009,
+   "mbid": "c91e1d7b-3887-4660-85e7-1b99f388e262",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c4/93/11/c49311cd-8045-f49f-d80c-0c273f956cde/mzaf_12007164878327235644.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458072",
+   "title": "Aluminium",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458072,
+   "appleId": 1556049012,
+   "mbid": "37600fca-6cdc-4572-a4a9-0e495e1508a0",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/f7/f5/49f7f59a-15e8-a658-2bb8-4cb5cb284dd9/mzaf_4475389335550046486.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458082",
+   "title": "Mannschaft (feat. Freeze Corleone)",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458082,
+   "appleId": 1556049015,
+   "mbid": "ae9aa14a-3092-4fdd-8361-e06babf4d4fa",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/75/22/4a752270-3b2a-4256-df9c-75c24a621902/mzaf_13825478692622122090.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458092",
+   "title": "Grand bain",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458092,
+   "appleId": 1556049018,
+   "mbid": "28020b10-4a3b-4fbf-ab78-f68c1780f0fd",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/48/27/54482772-1c57-0482-b71e-4980a7ded15d/mzaf_2845930056375303767.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458102",
+   "title": "Crack",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458102,
+   "appleId": 1556049021,
+   "mbid": "3b8572da-2798-4d94-bcd7-fe4c8f7f3678",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/63/84/fb/6384fb82-e614-ce5c-6fbb-0ca93a0b1e0b/mzaf_10770334550827029226.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458112",
+   "title": "La battue",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458112,
+   "appleId": 1556049024,
+   "mbid": "6e53b23b-02cf-4fa1-b2ef-d494118de64f",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f2/af/2c/f2af2c05-4701-3642-c9da-02eb966d9910/mzaf_15489388805759432596.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458122",
+   "title": "Zone à danger",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458122,
+   "appleId": 1556049026,
+   "mbid": "638750dd-e5b7-4b42-b000-f7c91d793e86",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/91/07/b7/9107b7e2-bf4d-3078-1e11-39e51f130046/mzaf_7376239680107985086.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458132",
+   "title": "Euro",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458132,
+   "appleId": 1556049028,
+   "mbid": "c5be3550-c5ac-40e5-9902-b6b69d23a962",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/90/45/ad/9045ad81-3bb2-1824-4233-1c917307a7e0/mzaf_16762541888003669717.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458142",
+   "title": "Assoces",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458142,
+   "appleId": 1556049032,
+   "mbid": "91663ae3-5551-4067-9fb4-b936f818656d",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/e4/ef/4fe4ef48-d2b3-eee4-f276-fdcbe8449ae2/mzaf_10016526463482560129.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458152",
+   "title": "Parano",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458152,
+   "appleId": 1556049034,
+   "mbid": "03453539-96f9-45d2-afdc-615d58679f27",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/30/81/9f308103-194c-fef4-fb79-57c052047e6f/mzaf_2196304711800245009.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458162",
+   "title": "Corrida",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458162,
+   "appleId": 1556049130,
+   "mbid": "f489ead7-2a81-4b65-9078-3bdfd7306977",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/e8/a1/bce8a179-47a7-8c73-10a4-9e3c9fc8898f/mzaf_4881291521030830619.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458172",
+   "title": "Le coup d’avance",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458172,
+   "appleId": 1556049131,
+   "mbid": "ca2165ba-bc7f-4749-9194-1acfeaa48097",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/b8/c0/92b8c0af-728c-8658-1ce2-ed2167338974/mzaf_505957184975495519.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458182",
+   "title": "Raisons",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458182,
+   "appleId": 1556049132,
+   "mbid": "1f70389e-88ea-41cf-aab9-fe062e432636",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/6b/87/456b872c-3681-1c4d-f8fe-47728a082c11/mzaf_13715934530190615624.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458192",
+   "title": "Plus rien à se dire",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458192,
+   "appleId": 1556049136,
+   "mbid": "31e7aaa1-8231-48ea-8477-c5eb06b8e48f",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/2f/0a/972f0a18-83c9-a363-8c19-094f3d1238d8/mzaf_15066377184581604024.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458202",
+   "title": "Mode Akimbo (feat. Jul)",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458202,
+   "appleId": 1556049139,
+   "mbid": "b1127abc-fa7a-4c8f-9c14-a446892327ad",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/92/39/3e923966-3484-687f-c3f6-db4846d479e3/mzaf_2148377216799435689.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458212",
+   "title": "Mafia",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458212,
+   "appleId": 1556049140,
+   "mbid": "6787ee90-2255-4628-9fcc-08b3652afbaa",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/bf/03/03bf03ab-0738-3651-b222-c70c7b2f6536/mzaf_13686011115033738770.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458222",
+   "title": "Loup noir",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458222,
+   "appleId": 1556049148,
+   "mbid": "ec013cf2-c88c-4bd5-8f9e-1ea6764a09f6",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/7d/1c/1e7d1cd2-2193-5cda-f250-829db870e12d/mzaf_2252547629378267024.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458232",
+   "title": "Fantôme (feat. Le Rat Luciano et Jul)",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458232,
+   "appleId": 1563705913,
+   "mbid": "4da609d6-dde2-468f-80f0-fb620430b6cc",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/ac/95/9aac95ec-5413-0c1d-a608-d3464e1822e6/mzaf_8153636100314350522.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1347458242",
+   "title": "Tempête",
+   "artist": "SCH",
+   "album": "JVLIVS II",
+   "albumType": "album",
+   "releaseDate": "2021-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/dd1271a3bd02acde114f757a0ba6fe7e/250x250-000000-80-0-0.jpg",
+   "deezerId": 1347458242,
+   "appleId": 1563705916,
+   "mbid": "a9c4b515-bbed-4edb-a973-629fda79bc21",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1b/27/cc/1b27cc7c-7797-f957-0cf9-c8d0550efe23/mzaf_14955502307037071147.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1279418572",
+   "title": "Loup noir (A COLORS SHOW)",
+   "artist": "SCH",
+   "album": "Loup noir (A COLORS SHOW)",
+   "albumType": "single",
+   "releaseDate": "2021-03-15",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d9b3e7335b08228c9ec53d975a521c40/250x250-000000-80-0-0.jpg",
+   "deezerId": 1279418572,
+   "appleId": 1559026889,
+   "mbid": null,
+   "sources": [
+    "deezer",
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/90/48/7d/90487d30-1a74-0ef1-c6a7-a2d0197555da/mzaf_4810028314438119196.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1188537132",
+   "title": "La vie du binks (feat. Hornet La Frappe, Leto, Sadek, Soprano)",
+   "artist": "DA Uzi (avec SCH)",
+   "album": "La vie du binks (feat. Hornet La Frappe, Leto, Sadek, Soprano)",
+   "albumType": "collab",
+   "releaseDate": "2021-01-01",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/face8c12d4d0dd231618e933acaf52b1/250x250-000000-80-0-0.jpg",
+   "deezerId": 1188537132,
+   "appleId": null,
+   "mbid": "5d50637a-28a0-4df0-b688-4d45cdaebd00",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz1171794722",
+   "title": "Mother Fuck",
+   "artist": "Jul (avec SCH)",
+   "album": "Mother Fuck",
+   "albumType": "collab",
+   "releaseDate": "2020-12-11",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/25a4f458eb40c955177a836480094e2c/250x250-000000-80-0-0.jpg",
+   "deezerId": 1171794722,
+   "appleId": 1666676025,
+   "mbid": "968a7257-d890-42bf-99af-bc57adfad432",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/77/89/0f778986-31f2-472b-3bdc-b3c737efd3da/mzaf_16643745339952684960.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1535176487",
+   "title": "American Airlines (feat. SCH)",
+   "artist": "Sofiane",
+   "album": "American Airlines (feat. SCH)",
+   "albumType": "collab",
+   "releaseDate": "2020-10-14",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/48/b6/63/48b6636f-693c-25c3-3a03-e270857f6c15/20UMGIM89690.rgb.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1535176487,
+   "mbid": "203935e0-2a6e-4b36-bb9d-e4a34b838cac",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/11/c2/dd11c209-861f-d233-b246-09a65a947a0d/mzaf_3935834850192865914.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1101873752",
+   "title": "L'étoile sur le maillot",
+   "artist": "L'Algerino (avec SCH)",
+   "album": "L'étoile sur le maillot",
+   "albumType": "collab",
+   "releaseDate": "2020-10-09",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2663755a5d742cb9d3e3e6d0b29d368/250x250-000000-80-0-0.jpg",
+   "deezerId": 1101873752,
+   "appleId": null,
+   "mbid": "558b6cea-ca83-4465-9d10-b9b2ae634318",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz1101873772",
+   "title": "C'est maintenant",
+   "artist": "Naps (avec SCH)",
+   "album": "C'est maintenant",
+   "albumType": "collab",
+   "releaseDate": "2020-10-09",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2663755a5d742cb9d3e3e6d0b29d368/250x250-000000-80-0-0.jpg",
+   "deezerId": 1101873772,
+   "appleId": null,
+   "mbid": "302322e9-7817-4314-a443-f7568c34951d",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz1101875142",
+   "title": "Je suis Marseille",
+   "artist": "Jul (avec SCH)",
+   "album": "Je suis Marseille",
+   "albumType": "collab",
+   "releaseDate": "2020-10-09",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e2663755a5d742cb9d3e3e6d0b29d368/250x250-000000-80-0-0.jpg",
+   "deezerId": 1101875142,
+   "appleId": null,
+   "mbid": "8707ecc5-07d6-4a7f-89b8-2b4be7a6dcec",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz1049999812",
+   "title": "Bande organisée",
+   "artist": "Kofs (avec SCH)",
+   "album": "Bande organisée",
+   "albumType": "collab",
+   "releaseDate": "2020-10-08",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/d26b907ad10293b61b3d1b4b845e153b/250x250-000000-80-0-0.jpg",
+   "deezerId": 1049999812,
+   "appleId": 1527333872,
+   "mbid": "12e78636-31c7-4f63-98f4-b8b0e645298c",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/2c/d1/de2cd121-766d-cf68-bb50-40d6d703e074/mzaf_12894448565688904442.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1530018934",
+   "title": "Comme un dream (feat. SCH)",
+   "artist": "Guirri Mafia",
+   "album": "Comme un dream (feat. SCH)",
+   "albumType": "collab",
+   "releaseDate": "2020-09-10",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/39/b9/74/39b97455-7a84-9366-acb1-caa50f8b2a68/cover.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1530018934,
+   "mbid": "723d461e-95d0-4f49-b7f3-11124052ed54",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/00/db/e7/00dbe7a2-7d9a-3f4e-ae16-dd35ea781a63/mzaf_3730960953367903270.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1539773343",
+   "title": "CryBaby (feat. SCH)",
+   "artist": "Merlin",
+   "album": "CryBaby (feat. SCH)",
+   "albumType": "collab",
+   "releaseDate": "2020-05-21",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/50/01/cd/5001cdb8-572f-c7b1-7ba3-bb7820a33663/artwork.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1539773343,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/e5/40/ac/e540ac31-e272-c6a4-dc9d-5f3d08234b6c/mzaf_3745384193144157939.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz900445602",
+   "title": "Business (feat. SCH)",
+   "artist": "Bosh",
+   "album": "Business (feat. SCH)",
+   "albumType": "collab",
+   "releaseDate": "2020-03-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ad8e29b47665d419d17476047fdc9d27/250x250-000000-80-0-0.jpg",
+   "deezerId": 900445602,
+   "appleId": 1502303817,
+   "mbid": "7e80c3f3-f2fb-4438-812f-8fa996f921b1",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/6c/ba/4a6cbaa2-5e17-e46b-42a6-23f55e5bee93/mzaf_13998014190388876290.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1771899400",
+   "title": "Valise (feat. Koba LaD & SCH)",
+   "artist": "Rim'K",
+   "album": "Valise - feat. Koba LaD, SCH",
+   "albumType": "collab",
+   "releaseDate": "2020-03-05",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/20/02/db20023c-3041-a039-6fa0-35d7a082caf2/3663729342782_cover.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1771899400,
+   "mbid": "fca25685-aaff-4032-9c4b-74d957589de3",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/f4/3c/b5f43ce3-b72b-ce72-e03f-19cfc0d806af/mzaf_4429876999679838386.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1497594779",
+   "title": "Dale (feat. Leo & Sch)",
+   "artist": "Marlon Pacman",
+   "album": "Dale (feat. Leo & Sch)",
+   "albumType": "collab",
+   "releaseDate": "2020-01-30",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/f2/da/4c/f2da4cf2-bf83-d74a-391c-fbf47c1d6114/artwork.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1497594779,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/2b/cb/a7/2bcba72d-2497-822d-af5e-7dd74f64546b/mzaf_12323380178389108402.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733902",
+   "title": "Cervelle",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733902,
+   "appleId": 1486357511,
+   "mbid": "aeb852c4-2f9e-4def-8711-43ea079f7155",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/7f/2a/2b7f2a7f-e248-69a8-794a-80fbec9196e6/mzaf_6561595244141658281.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733912",
+   "title": "All Eyes On Me",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733912,
+   "appleId": 1486357512,
+   "mbid": "e1d6dca9-fb48-439a-a9ff-b0326176bfbd",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/97/bf/db97bfc4-7108-07a8-52a8-e32b2da34d7c/mzaf_12222204356541742512.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733922",
+   "title": "Mayday (feat. Ninho)",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733922,
+   "appleId": 1486357514,
+   "mbid": "4d273d3a-32f1-4cf7-b929-3826c4079606",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/39/ee/86/39ee862c-a9c9-75ae-8377-3a311abbdc47/mzaf_12219261044020530836.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733932",
+   "title": "Petit coeur",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733932,
+   "appleId": 1486357515,
+   "mbid": "9ce34250-2484-4de6-b4f1-b74d61456933",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/c1/2a/a8c12a82-f334-4270-ebcf-b56493426efc/mzaf_11596684684832919680.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733942",
+   "title": "Tant pis",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733942,
+   "appleId": 1486357516,
+   "mbid": "23ef030e-c011-4b2c-92e4-ef8a44d92a23",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/fc/e2/65fce2b3-c50c-6149-180e-89eb4e59740b/mzaf_246932468133377801.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733952",
+   "title": "R.A.C.",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733952,
+   "appleId": 1486357517,
+   "mbid": "33245d0e-c557-4376-a418-dbc4038ee82b",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/81/43/188143c6-dfd6-745d-07af-dbe871105b2a/mzaf_17529786212344711083.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733962",
+   "title": "Paye",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733962,
+   "appleId": 1486357519,
+   "mbid": "5ac90df6-efe8-4782-a0d6-125341195f2d",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/fe/2c/37fe2cdc-fb88-9ef1-6ee1-90e08b86876e/mzaf_5948068280489942578.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733972",
+   "title": "Interlude",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733972,
+   "appleId": 1486357520,
+   "mbid": "a7232310-4a3c-4817-acba-c2a4c531e9a3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/d5/c8/fbd5c8a3-9666-3563-fabb-156a6da77f65/mzaf_1531306693148816778.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733982",
+   "title": "Solitude (feat. Rim'K)",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733982,
+   "appleId": 1486357521,
+   "mbid": "626d848a-c215-4faf-b86f-0d52772e0c0a",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/e1/3d/70e13dde-a50d-afcb-40e9-f4ba286bf1eb/mzaf_9285134481720078804.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820733992",
+   "title": "Ça ira",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820733992,
+   "appleId": 1486357522,
+   "mbid": "cfc1d85b-8409-4252-bceb-9bde1bc657a3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/6f/62/b06f62dd-a091-b190-3f3b-eee7d06fc8b7/mzaf_13496285127036068088.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820734002",
+   "title": "Ciment",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820734002,
+   "appleId": 1486357524,
+   "mbid": "f1ac2a80-1a93-4a85-8374-96f5ad3bbbc3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/2a/b6/872ab616-1eb4-59bc-5e21-fcb9d03c599d/mzaf_11480212918194464235.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820734012",
+   "title": "Super Silver Haze (feat. Heuss L'Enfoiré)",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820734012,
+   "appleId": 1486357525,
+   "mbid": "b63abbea-41cd-42ae-b104-ed471b1e036d",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c2/35/f5/c235f5fd-bf57-0099-2bd0-5c9df3082166/mzaf_15365922716861906231.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820734022",
+   "title": "Tirer un trait",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820734022,
+   "appleId": 1486357526,
+   "mbid": "2a66f5f0-931a-45cf-a876-2c254dbb2680",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/7c/6e/ae7c6e7d-fe3b-5877-4965-7a7c05f6f14a/mzaf_7855830249183574497.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820734032",
+   "title": "Every Day (feat. Capo Plaza et Soolking)",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820734032,
+   "appleId": 1486357527,
+   "mbid": "49437f92-cbe6-4afb-a47e-8d4c0563acbe",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/25/05/37/250537ab-f29d-6d65-6707-52e4a2c39444/mzaf_10269016349047777729.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820734042",
+   "title": "Frime",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820734042,
+   "appleId": 1486357528,
+   "mbid": "723c50fd-515e-424f-ad14-e82bb95269f0",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/17/88/e817881a-7ea9-ded6-d3ac-f6df22dc6535/mzaf_3798454467322106132.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820734052",
+   "title": "Baden Baden (feat. Maître Gims)",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820734052,
+   "appleId": 1486357529,
+   "mbid": "5ce8912f-f6ad-41b2-807d-a34b2bb4db89",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/12/1a/9d121a1b-6b69-3617-ca70-f4e20da58d4a/mzaf_3493855464067310706.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz820734062",
+   "title": "Ah gars",
+   "artist": "SCH",
+   "album": "Rooftop",
+   "albumType": "album",
+   "releaseDate": "2019-11-29",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/9451d30fbbd659f5e40c7ff71827fe5f/250x250-000000-80-0-0.jpg",
+   "deezerId": 820734062,
+   "appleId": 1486357530,
+   "mbid": "0fd16c9d-efc8-413b-9b6d-f73688ac5a0b",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/a5/15/3ba51542-995d-dd92-6943-bb9d1ac53759/mzaf_12126820901208445764.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1481376272",
+   "title": "Secteur (feat. SCH)",
+   "artist": "Le A",
+   "album": "Secteur (feat. SCH)",
+   "albumType": "collab",
+   "releaseDate": "2019-09-30",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/13/ca/4e13cab7-c46e-80e8-c2de-acdaf1c9eac5/cover.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1481376272,
+   "mbid": "ea23455b-6d0d-4dd7-85c2-342395383c35",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/86/83/1c/86831cf6-b02e-4b1a-2ad0-95abb3b4241b/mzaf_100947038197563785.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz705519792",
+   "title": "Haut standing",
+   "artist": "SCH",
+   "album": "Haut standing",
+   "albumType": "single",
+   "releaseDate": "2019-07-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/bcf27259b980990e94ceba21e76d9e00/250x250-000000-80-0-0.jpg",
+   "deezerId": 705519792,
+   "appleId": 1470414055,
+   "mbid": "5d37caa2-64f3-4017-9b0e-eaf982dd1405",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/66/6d/fb666d96-ca5a-bfc3-4f13-b310d5248f8c/mzaf_17645641701554726457.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569245912",
+   "title": "Intro - Le déluge",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569245912,
+   "appleId": 1438509954,
+   "mbid": "7ecdecab-3f34-4c0f-bda1-b9e9f1c08135",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/08/61/46086104-e140-2c16-d251-c98ab30fc090/mzaf_4606509453469794018.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569245922",
+   "title": "VNTM",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569245922,
+   "appleId": 1438509957,
+   "mbid": "6aae1418-f26b-420e-a99d-6d79dc8b033f",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/2f/26/652f26c5-9d77-a656-5754-7d322cc7c71d/mzaf_384941622150323068.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569245932",
+   "title": "Pharmacie",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569245932,
+   "appleId": 1438509958,
+   "mbid": "ef4bb73f-3960-4d66-a8fd-c873bfdf12ca",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/aa/52/40aa5246-ff38-8f95-8cf3-0a34711e4ce9/mzaf_15273153601316288791.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569245942",
+   "title": "Tokarev",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569245942,
+   "appleId": 1438509961,
+   "mbid": "ae0022ce-8568-4672-957f-7591609be4e7",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/93/69/8d9369d4-3fe5-fce8-a4a7-d076567cf8da/mzaf_10467975328045865532.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569245952",
+   "title": "Interlude - 420 mètres",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569245952,
+   "appleId": 1438509962,
+   "mbid": "7039de0c-daae-4bde-afc3-2ee15837e85d",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/fc/51/51fc51bd-4c23-f1dc-9fda-8421801e7819/mzaf_1574991165250153246.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569245962",
+   "title": "Otto",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569245962,
+   "appleId": 1438509964,
+   "mbid": "0755c939-81df-4894-86d6-c4f398cafa7c",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/07/cb/1207cb01-bc6f-abff-88af-1a3f879c6ae0/mzaf_8613251721287809012.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569245972",
+   "title": "Skydweller",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569245972,
+   "appleId": 1438509965,
+   "mbid": "bf7929df-1ea9-4098-b4cc-e7b78bda2ff6",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/22/15/7a2215f8-289a-8825-199a-e9b0710c8f95/mzaf_838645179842476626.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569245982",
+   "title": "Facile",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569245982,
+   "appleId": 1438509967,
+   "mbid": "1bf25d11-dfb7-4d94-950f-501a3a3a5c7a",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5d/3f/15/5d3f15dc-611a-15b1-0e4d-371da0300b9b/mzaf_17438189600454807719.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569245992",
+   "title": "Prêt à partir (feat. Ninho)",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569245992,
+   "appleId": 1438509969,
+   "mbid": "f556f4d7-ecec-42de-b2ad-44031adc707c",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/74/fc/cb74fc35-f557-daed-fb61-f36db075cf79/mzaf_6459830972553263776.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569246002",
+   "title": "Mort de rire",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569246002,
+   "appleId": 1438510032,
+   "mbid": "f0575ef5-de3c-40af-9b37-6488356ef971",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/e9/27/81e92788-7ce7-751e-0a50-6ea15cf27c82/mzaf_16055896587307436428.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569246012",
+   "title": "Ivresse & Hennessy",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569246012,
+   "appleId": 1438510033,
+   "mbid": "a12d0572-94dc-42e8-8409-d7a92ddca46e",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/4f/42/d24f4202-c4db-0b3f-20f6-559b64b6610a/mzaf_8533319622658718430.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569246022",
+   "title": "J't'en prie",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569246022,
+   "appleId": 1438510035,
+   "mbid": "94a185a2-6284-4ea4-8d31-533c0020a670",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/53/dc/3e53dcdd-2616-2ea1-117b-af75547ab036/mzaf_4767772010961540559.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569246032",
+   "title": "Interlude - Beretta 92FS",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569246032,
+   "appleId": 1438510038,
+   "mbid": "9550ed1d-20de-478f-9552-c09a467b8517",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/8c/63/e48c63eb-7210-17ef-f7e1-e2218f4c056f/mzaf_8130547766970965834.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569246042",
+   "title": "Le code",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569246042,
+   "appleId": 1438510039,
+   "mbid": "3b99c5b7-0f9c-4877-9651-59ec0ad1133e",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/a2/4d/b2a24d0e-6836-624f-7caa-c2f3fa7603b8/mzaf_13673474630215397202.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569246052",
+   "title": "Incompris",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569246052,
+   "appleId": 1438510041,
+   "mbid": "7df02fcc-5da9-4047-add5-501710fdb7c3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/a8/c8/3ba8c8d1-e412-9376-7d68-fd88946de59c/mzaf_17701480488002048436.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569246062",
+   "title": "Ciel rouge",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569246062,
+   "appleId": 1438510046,
+   "mbid": "376dcb97-35eb-43e1-9eb8-836bafa7a800",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/98/fe/8b98fe3d-a0da-471a-980d-bd56cadeaff2/mzaf_1386692702307378375.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz569246072",
+   "title": "Bénéfice",
+   "artist": "SCH",
+   "album": "JVLIVS",
+   "albumType": "album",
+   "releaseDate": "2018-10-19",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18ae33fae9a42188c315da68815ae836/250x250-000000-80-0-0.jpg",
+   "deezerId": 569246072,
+   "appleId": 1438510047,
+   "mbid": "98534bf8-e877-467c-81d0-3b72e118d541",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/5f/64/d65f64d4-f210-694b-cef0-8e15baecdc65/mzaf_6926157647048400761.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1680063558",
+   "title": "INTERNATIONAL GANGSTAS (feat. SCH)",
+   "artist": "Farid Bang, 6ix9ine & CAPO",
+   "album": "INTERNATIONAL GANGSTAS (feat. SCH)",
+   "albumType": "collab",
+   "releaseDate": "2018-09-21",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f0/c9/3c/f0c93c35-be5d-c352-1ecf-72c3eda7f9af/cover.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1680063558,
+   "mbid": "0e94a177-8dd9-4dd4-adc9-aa07137be828",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/73/08/8d730800-e43e-fdea-4b1e-7c8b45b8918d/mzaf_13928891545880229555.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105381",
+   "title": "Comme si",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105381,
+   "appleId": 1440877294,
+   "mbid": "bcbcdc72-298a-49f9-b9e3-9e752e513968",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/31/0f/0c310fbe-27b3-4f2c-ace6-4bb3202fea7e/mzaf_1209190482193430626.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105391",
+   "title": "Nino Brown",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105391,
+   "appleId": 1440877505,
+   "mbid": "8cca3a7c-0159-4686-aff1-cdcb3248ed05",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f0/5e/d3/f05ed3ff-1bd3-0b00-2cb3-dce947dc2845/mzaf_3545133193345043878.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105401",
+   "title": "Allez leur dire",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105401,
+   "appleId": 1440877601,
+   "mbid": "7ca3f6ca-4d53-4706-931f-8e2843a5e471",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/bc/e7/15bce787-03c1-ec11-5d3c-753a5caf32bd/mzaf_15415875474925809856.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105411",
+   "title": "Day Date",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105411,
+   "appleId": 1440877605,
+   "mbid": "7d8ced64-1126-4951-b9ca-75853242c164",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/b8/b0/08b8b02f-2242-b352-b4a0-961a368a3973/mzaf_9792297180207634560.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105421",
+   "title": "MAC 11",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105421,
+   "appleId": 1440877622,
+   "mbid": "5632ab67-28b3-4136-8676-24685e198e60",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/f9/2f/1cf92fe0-01df-d842-1382-c41cc13e7fb7/mzaf_11669997901222261957.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105431",
+   "title": "Les années de plomb",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105431,
+   "appleId": 1440877903,
+   "mbid": "f9ad7b2e-8fac-4c11-9f63-045f9099a869",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/d3/d8/31d3d88b-fda9-45ed-c7a8-5b90bff0735d/mzaf_6857037259500634015.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105441",
+   "title": "Pas la paix",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105441,
+   "appleId": 1440877909,
+   "mbid": "7b05684a-db8d-436a-bf75-7c11ce4da946",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/28/c3/ac/28c3ac95-a443-b3e7-566f-dc079b9fdb82/mzaf_6212103947013524799.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105451",
+   "title": "J'attends",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105451,
+   "appleId": 1440877927,
+   "mbid": "a689863e-383c-43ec-bfc2-8ef02cfb83f1",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/81/0b/d7810b09-159b-d0a9-f464-ecf3f994c5f0/mzaf_7253074066072471165.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105461",
+   "title": "Ma kush",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105461,
+   "appleId": 1440878064,
+   "mbid": "f1a6f6a9-4bd1-470e-9cfb-b58b7498e961",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/2d/9c/df2d9c7d-7ffb-e0e1-37d4-1144f7097643/mzaf_14391015687964354626.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105471",
+   "title": "Poupée russe",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105471,
+   "appleId": 1440878075,
+   "mbid": "9f59ac25-c0fe-44f8-a972-2e89d42fc12f",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/2c/a7/382ca77d-f5d9-81b7-34b5-0bde55a56f54/mzaf_9741507250710159629.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105481",
+   "title": "6.45i",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105481,
+   "appleId": 1440878080,
+   "mbid": "3bb183e0-0136-43b8-be45-6178b070c2e6",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/97/58/64975835-4f24-7c24-80cf-ce9b8c8a4fb2/mzaf_7588729532951448628.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105491",
+   "title": "Slow Mo",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105491,
+   "appleId": 1440878175,
+   "mbid": "d30d07ba-b13f-4a70-b348-f44e8943ead8",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/9d/31/119d3102-c3da-6ca8-9047-37e13915af5e/mzaf_13779789546590835252.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105501",
+   "title": "La nuit",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105501,
+   "appleId": 1440878184,
+   "mbid": "7668a1d5-348f-4360-8750-f447446d8ea6",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/df/09/d8/df09d888-8497-1530-c4fb-2f6ea78e6902/mzaf_9748311643602401884.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105511",
+   "title": "Ca va",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105511,
+   "appleId": 1440878198,
+   "mbid": "d2b48f0f-bd7c-49f1-8854-c33750444d0e",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/c5/be/d7c5be75-493b-de77-353d-0e3303122004/mzaf_8124827396514166108.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105521",
+   "title": "Météore",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105521,
+   "appleId": 1440878422,
+   "mbid": "cfe11ba0-0fe1-4c8a-924c-752af2fa53c3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/ea/da/b6eada91-0c60-42af-0b51-f0b715d31a5c/mzaf_4053901247497466838.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz357105531",
+   "title": "Temps mort",
+   "artist": "SCH",
+   "album": "Deo Favente",
+   "albumType": "album",
+   "releaseDate": "2017-05-05",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/35260141a4a408b1fb0053e3224a1adf/250x250-000000-80-0-0.jpg",
+   "deezerId": 357105531,
+   "appleId": 1440878428,
+   "mbid": "bf47e479-bb3d-4968-9f49-4b6ef85437c3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/a3/c5/8ea3c581-4c71-4d69-9c21-d4b9633be8cb/mzaf_2305019581074805799.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1217859666",
+   "title": "Ciel (feat. Sch)",
+   "artist": "Worms-T",
+   "album": "Ciel (feat. Sch)",
+   "albumType": "collab",
+   "releaseDate": "2017-03-19",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/d6/ef/cf/d6efcf92-5f76-b841-18a5-4bc85c8806e6/cover.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1217859666,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/64/6f/88/646f8884-16ca-46fc-948f-0ede3b3af22b/mzaf_10382902540757102638.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1440864935",
+   "title": "Balenciaga (feat. Sch)",
+   "artist": "Sfera Ebbasta",
+   "album": "Sfera Ebbasta",
+   "albumType": "collab",
+   "releaseDate": "2016-09-09",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ac/b7/21/acb72195-e5bf-f6bd-5f1e-e886ea1cb6e7/00602557145502.rgb.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1440864935,
+   "mbid": "d06fe75e-32f2-41db-a593-784086a4f255",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/31/f9/d731f918-5960-46cd-fb58-6a276a2c4e54/mzaf_3686628223743753137.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz2833831322",
+   "title": "Booska Prequel",
+   "artist": "SCH",
+   "album": "Booska Prequel",
+   "albumType": "single",
+   "releaseDate": "2016-06-06",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/78188cd28c335cc1078fc5994dd4c405/250x250-000000-80-0-0.jpg",
+   "deezerId": 2833831322,
+   "appleId": 1750545795,
+   "mbid": null,
+   "sources": [
+    "deezer",
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/28/2f/3e282f01-2e2b-90fe-f1d2-9193fdc7360d/mzaf_9199364380360568479.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600952",
+   "title": "Anarchie",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600952,
+   "appleId": 1444175496,
+   "mbid": "399f687c-3bbc-4ee9-8c63-af2e325928ed",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/5e/51/ed5e516b-860b-9b77-f555-6bbdba687ce0/mzaf_4472170619123293214.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600954",
+   "title": "Trop énorme",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600954,
+   "appleId": 1444175665,
+   "mbid": "32fd59c3-eb00-45e7-b61e-1cf17985375c",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7f/0d/a2/7f0da221-fd24-7662-b473-1cea5bed4dbc/mzaf_3796103564685629291.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600956",
+   "title": "Je la connais",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600956,
+   "appleId": 1444175671,
+   "mbid": "ff480c59-6fa7-4846-9bab-12b273cd3c54",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/97/45/1297450c-bf9b-92ea-9e06-7b0fa2968097/mzaf_11508099568307931559.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600966",
+   "title": "Cartine Cartier",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600966,
+   "appleId": 1444175678,
+   "mbid": "144f4ae1-19fb-4763-9c04-d43d2f790c26",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/fa/07/5afa07da-202e-de5d-a935-87e9691916c5/mzaf_18077865462030404866.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600970",
+   "title": "Le doc",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600970,
+   "appleId": 1444175833,
+   "mbid": "5c847457-b218-4522-873e-8f6f6171e923",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/b9/a9/a4b9a9f7-6823-66a3-bedf-b1ebc6f2b6ab/mzaf_9718840934230031722.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600974",
+   "title": "Neuer",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600974,
+   "appleId": 1444175836,
+   "mbid": "f65b108e-0945-48e2-b03f-136b89ff0e28",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/63/95/b1639536-7a80-de1f-0462-031eaaadc814/mzaf_6458705164816701861.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600978",
+   "title": "Alleluia",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600978,
+   "appleId": 1444175838,
+   "mbid": "bd51516f-3606-436d-9cf3-6843b928232a",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/69/1e/43/691e4346-e74d-36fe-b77b-ef717c8774b9/mzaf_8624340604297081722.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600984",
+   "title": "Allo maman",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600984,
+   "appleId": 1444175844,
+   "mbid": "4471d3a5-8ea7-4bea-b2dd-5871794d3e28",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/06/64/f2/0664f2f9-2dd6-96a0-fece-4d42e62c9391/mzaf_13827123723133928972.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600988",
+   "title": "Quand on était momes",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600988,
+   "appleId": 1444175851,
+   "mbid": "4b63dd07-0032-4eb5-9fa2-60b828519b11",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ab/f8/67/abf86779-4e39-b54c-f731-3e4cb8ad4aba/mzaf_13315528883112691540.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600992",
+   "title": "Dix-neuf",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600992,
+   "appleId": 1444176281,
+   "mbid": "f10744dc-b767-4d21-a27c-641c2ae721ab",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/64/fd/d664fdda-9a98-e3da-7a4b-cd79729228b9/mzaf_8638439604765824463.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125600996",
+   "title": "Himalaya",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125600996,
+   "appleId": 1444176293,
+   "mbid": "2c504dc2-b508-4e0f-afe9-db9872ca83d7",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/cd/ff/8fcdff3a-3855-b2df-2c57-ca56183f143b/mzaf_5679121386470349281.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125601002",
+   "title": "Essuie tes larmes",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125601002,
+   "appleId": 1444176306,
+   "mbid": "a16e062b-cd15-41da-aad3-7a97170f6235",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/89/9d/9c899d89-860f-d2ff-4226-b05b4209d420/mzaf_3914992316062876584.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz125601006",
+   "title": "Murcielago",
+   "artist": "SCH",
+   "album": "Anarchie",
+   "albumType": "album",
+   "releaseDate": "2016-06-03",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/07d50cc50f4d446b7cbe9016cd0b0c3a/250x250-000000-80-0-0.jpg",
+   "deezerId": 125601006,
+   "appleId": 1444176493,
+   "mbid": "f328634c-20fe-4aa4-8672-3828326129ee",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/29/99/70/29997026-77e9-fec9-bdd0-f4440adf4286/mzaf_3928241000761450852.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1093474208",
+   "title": "Booskalpel (Version live)",
+   "artist": "SCH",
+   "album": "Booska Pefra, Vol. 2",
+   "albumType": "album",
+   "releaseDate": "2016-04-15",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/1d/ef/2f/1def2f43-0418-4343-ae4c-55a7238fab88/cover.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1093474208,
+   "mbid": "973092cc-127d-4830-9ed6-27a4dffc6756",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/80/9f/c0809f35-8e33-2321-8de6-c1da794efe92/mzaf_12208235494028243618.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736672",
+   "title": "John Lennon",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736672,
+   "appleId": 1440845760,
+   "mbid": "6f1124be-15b4-49bd-894b-f87dcf6cfbe3",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/21/42/4e/21424ef0-e029-683e-f422-19ea12b824ad/mzaf_1274728592576711201.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736674",
+   "title": "A7",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736674,
+   "appleId": 1440845877,
+   "mbid": "7fe3e973-745c-408c-8fd8-4de1b3c01f86",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/31/8f/a3318f66-3df4-769d-e90a-157344280f0d/mzaf_349699260663860487.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736676",
+   "title": "Solides",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736676,
+   "appleId": 1440845887,
+   "mbid": "1a0f4f91-f219-4395-838d-93d25b439f34",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/54/a2/7d54a2a2-34e3-3f6f-24f3-d39303353eb4/mzaf_14774327849665569158.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736678",
+   "title": "Gedeon",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736678,
+   "appleId": 1440845890,
+   "mbid": "092bbc39-5ef7-4259-9284-d72eae02b3e7",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/47/ab/0f47abf4-3789-1156-6534-7484c81a3955/mzaf_18381534436372719964.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736680",
+   "title": "Rêves de gosse",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736680,
+   "appleId": 1440846078,
+   "mbid": "ccc34bed-23de-4193-9937-6614a06ca9f5",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/71/b9/b071b961-6228-6053-d48f-dc7eb585ae6d/mzaf_6375079461023561370.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736682",
+   "title": "Genny & Ciiro",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736682,
+   "appleId": 1440846087,
+   "mbid": null,
+   "sources": [
+    "deezer",
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/84/72/ca84724b-8c9e-51a4-8f79-1483323ee524/mzaf_6317824735972794327.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736684",
+   "title": "Gomorra",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736684,
+   "appleId": 1440846099,
+   "mbid": "105ca466-4750-4699-81e5-2fedda0b989f",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/da/68/14/da68145c-13a1-eae8-c4a5-2056a3e33da3/mzaf_1168114184684675793.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736686",
+   "title": "Mauvaises idées",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736686,
+   "appleId": 1440846168,
+   "mbid": "d4833f1d-ff7b-4326-af66-b8ff7b97e647",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/4b/86/ff4b86ae-6023-3a3d-b4f3-4932534c5d24/mzaf_4626576765997789336.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736688",
+   "title": "Liquide",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736688,
+   "appleId": 1440846179,
+   "mbid": "5d538090-c220-4ab2-8ba7-a4752c518f63",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/92/0a/98/920a9867-d93c-f638-c681-8a374bb3f2af/mzaf_5694702945295324505.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736690",
+   "title": "Pas de manières",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736690,
+   "appleId": 1440846188,
+   "mbid": "303a991f-9b79-40a6-821c-5f88bb8b2c42",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/80/26/87/80268780-15d1-2dd3-38f0-184ef44dbd23/mzaf_4307230201730341258.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736692",
+   "title": "Drogue prohibée",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736692,
+   "appleId": 1440846378,
+   "mbid": "93a7c647-1c98-4368-8a0b-bad56e70b882",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/42/40/b7424029-e2e1-09f9-970b-6065923634c9/mzaf_16591373332613690338.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736694",
+   "title": "Champs-Élysées",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736694,
+   "appleId": 1440846388,
+   "mbid": "d932ff9e-810a-4ebe-9532-8bf51bc0d1fa",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/72/87/d0/7287d05b-89c1-6d41-c135-e1dfd3fb161d/mzaf_16508121887726998912.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736696",
+   "title": "J'reviens de loin",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736696,
+   "appleId": 1440846475,
+   "mbid": "e1058605-d703-401f-b1e3-5649e89d0b08",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/72/d1/de72d1ef-c496-f9fc-19f1-7bb8689d8865/mzaf_12445706892816492901.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz112736698",
+   "title": "Fusil",
+   "artist": "SCH",
+   "album": "A7",
+   "albumType": "album",
+   "releaseDate": "2015-11-13",
+   "cover": "https://cdn-images.dzcdn.net/images/cover/790e1986c368c44d27e333a741e377cc/250x250-000000-80-0-0.jpg",
+   "deezerId": 112736698,
+   "appleId": 1440846487,
+   "mbid": "c8d1a9fc-ce18-4179-9ab4-ddc4bcdde12f",
+   "sources": [
+    "deezer",
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/12/8c/10128c33-cfcb-8473-fbc2-bb8e7248a3ec/mzaf_12972228195505634538.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap1038884488",
+   "title": "Aniki, mon frère (feat. Sch)",
+   "artist": "Hooss",
+   "album": "French Riviera",
+   "albumType": "collab",
+   "releaseDate": "2015-08-18",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/5d/3c/f8/5d3cf8a2-993f-daee-7260-dd612070a732/cover.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 1038884488,
+   "mbid": "663c7806-5efa-457d-bfee-567485d444d0",
+   "sources": [
+    "apple",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0d/2a/0d/0d2a0dcd-67f2-6e30-b802-da7e2dc6b90f/mzaf_14120420704912616103.plus.aac.p.m4a"
+  },
+  {
+   "id": "ap298472889",
+   "title": "Oh Tequila",
+   "artist": "Rühmanns (Sch)erben, B.B. Jürgen, Libero5 & Willi Herren",
+   "album": "Kalinka",
+   "albumType": "collab",
+   "releaseDate": "2008-02-15",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/03/15/2e/mzi.kfehlqku.jpg/300x300bb.jpg",
+   "deezerId": null,
+   "appleId": 298472889,
+   "mbid": null,
+   "sources": [
+    "apple"
+   ],
+   "hasPreview": true,
+   "applePreview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/63/68/9c/63689cf8-d8ed-264a-771b-f96ca2fd985a/mzaf_13412136051964007108.plus.aac.p.m4a"
+  },
+  {
+   "id": "dz1162967572",
+   "title": "9 1 1 3 (feat. SCH)",
+   "artist": "Zola",
+   "album": "Survie",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b030bd0917310c21a41565cdd7a5fcf0/250x250-000000-80-0-0.jpg",
+   "deezerId": 1162967572,
+   "appleId": null,
+   "mbid": "ad19cfa3-3fc5-4b0d-9aa6-6bc0976ed1f2",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz545674882",
+   "title": "Hier (feat. SCH)",
+   "artist": "PLK",
+   "album": "Polak",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/76c62722955424a517f96130050beedd/250x250-000000-80-0-0.jpg",
+   "deezerId": 545674882,
+   "appleId": null,
+   "mbid": "fbb86b2f-49e6-4dd7-94cb-ef5560739eb5",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz994723882",
+   "title": "Smile (feat. SCH)",
+   "artist": "Lefa",
+   "album": "FAMOUS",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/e43a3e3dc3b5c5d3ed1565c5d5b5b18d/250x250-000000-80-0-0.jpg",
+   "deezerId": 994723882,
+   "appleId": null,
+   "mbid": "ca9ff53c-603b-4500-8fd4-809cea873ae7",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz639467612",
+   "title": "HS (feat. SCH)",
+   "artist": "Hamza",
+   "album": "Paradise",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/64eef4026816d404a6b1217fb773d52d/250x250-000000-80-0-0.jpg",
+   "deezerId": 639467612,
+   "appleId": null,
+   "mbid": "88550935-764c-4b4c-a5f3-90c733c9199b",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz850124072",
+   "title": "Solvable, Partie 1 (feat. SCH)",
+   "artist": "Niro",
+   "album": "Stupéfiant",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/801dbe088df88c917d4d495eda171300/250x250-000000-80-0-0.jpg",
+   "deezerId": 850124072,
+   "appleId": null,
+   "mbid": "0e38df7b-bf0b-4c92-9536-d7f8c1e079a4",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz917891682",
+   "title": "X2 (feat. SCH)",
+   "artist": "twinsmatic",
+   "album": "ATLAS",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/671efc3fe273c26ceb12447765dd341d/250x250-000000-80-0-0.jpg",
+   "deezerId": 917891682,
+   "appleId": null,
+   "mbid": "1ef787b8-6779-40fd-a810-a57d4d31c7d4",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz101261486",
+   "title": "La mallette",
+   "artist": "SCH",
+   "album": "Booska Pefra, Vol. 1",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/868e706ff5b1bb7009dc6ec6ba7be460/250x250-000000-80-0-0.jpg",
+   "deezerId": 101261486,
+   "appleId": null,
+   "mbid": "5829eed3-4dd5-4223-b5d6-d4a1dbaf0346",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz101346086",
+   "title": "Millions",
+   "artist": "SCH",
+   "album": "R.I.P.R.O Volume 1",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/ca52c5f0be93e58d18bf00b77b486984/250x250-000000-80-0-0.jpg",
+   "deezerId": 101346086,
+   "appleId": null,
+   "mbid": "3e6d50da-d860-4cfd-83f0-c68c29aa879a",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz4291703032",
+   "title": "Puro (feat. SCH)",
+   "artist": "IGO",
+   "album": "Les 2 Pieds D'dans",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/b526ce6c73aafb2a5b44994442b7f7b3/250x250-000000-80-0-0.jpg",
+   "deezerId": 4291703032,
+   "appleId": null,
+   "mbid": "9644f012-f0a9-4fa6-a62d-c991aea5358c",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz1154943472",
+   "title": "Pavel (feat. SCH)",
+   "artist": "13 Block",
+   "album": "BLO II",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/fdc3dbb354394ca4a1286fb0b126667c/250x250-000000-80-0-0.jpg",
+   "deezerId": 1154943472,
+   "appleId": null,
+   "mbid": "460a3254-1776-4e4d-8868-6d8e7321a1de",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz127041987",
+   "title": "La Paresse (feat. SCH)",
+   "artist": "Sadek",
+   "album": "La paresse (feat. SCH)",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/4e7b34642b5ddfc8cfbf50ee3407ff2a/250x250-000000-80-0-0.jpg",
+   "deezerId": 127041987,
+   "appleId": null,
+   "mbid": "c33a30c5-c075-4f14-837e-12b728a782ab",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz917611322",
+   "title": "Ni amour ni amitié (feat. SCH)",
+   "artist": "DA Uzi",
+   "album": "Architecte",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/c075eab22aadae85aa064254e608d672/250x250-000000-80-0-0.jpg",
+   "deezerId": 917611322,
+   "appleId": null,
+   "mbid": "9c2ff54a-f706-4318-938f-30cb09e31be0",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz1773268397",
+   "title": "Va jober (feat. SCH)",
+   "artist": "Soso Maness",
+   "album": "A l'aube",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/40b54984badbefa49aeb6229c1581e43/250x250-000000-80-0-0.jpg",
+   "deezerId": 1773268397,
+   "appleId": null,
+   "mbid": "1f4d2ed7-4d86-428b-b1b4-a1a9dc934341",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz2578013112",
+   "title": "Paradis",
+   "artist": "Shay, SCH",
+   "album": "Pourvu qu'il pleuve",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/7102f4bab74356b480dd165e1fcf5b5a/250x250-000000-80-0-0.jpg",
+   "deezerId": 2578013112,
+   "appleId": null,
+   "mbid": "1e859151-9a49-4333-bdc7-7c9fe8460f3f",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "dz2670566212",
+   "title": "PLAGE ENNEIGEE",
+   "artist": "WarEnd, SCH",
+   "album": "EMC",
+   "albumType": "collab",
+   "releaseDate": null,
+   "cover": "https://cdn-images.dzcdn.net/images/cover/18008d4b00cfc2f31435b7356519279d/250x250-000000-80-0-0.jpg",
+   "deezerId": 2670566212,
+   "appleId": null,
+   "mbid": "b516b48b-2049-4a7c-a2e2-63c71d21e07e",
+   "sources": [
+    "deezer",
+    "musicbrainz"
+   ],
+   "hasPreview": true,
+   "applePreview": null
+  },
+  {
+   "id": "mb105c6d0f-ee81-41ce-87d8-217e3eed9c1e",
+   "title": "13-4-Zoo",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "105c6d0f-ee81-41ce-87d8-217e3eed9c1e",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb11890a04-d0c3-4e37-b520-f18734f8ee5c",
+   "title": "Coco Remix",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "11890a04-d0c3-4e37-b520-f18734f8ee5c",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb222d31f1-cf1c-48ba-92bd-260981c8bbe3",
+   "title": "Booska Favente",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "222d31f1-cf1c-48ba-92bd-260981c8bbe3",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb2bef8e37-da44-4934-8ead-7b028b4fb986",
+   "title": "Balafre",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "2bef8e37-da44-4934-8ead-7b028b4fb986",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb2f397a00-91e7-45d0-bffc-9a668beb4da4",
+   "title": "BooskAnarchie",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "2f397a00-91e7-45d0-bffc-9a668beb4da4",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb31219477-9708-42f1-9ad2-18b945678bac",
+   "title": "Autobahn / Fine Day Anthem",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "31219477-9708-42f1-9ad2-18b945678bac",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb35ac1d5e-d0bf-4e49-aabd-7a829148cb72",
+   "title": "Caractère",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "35ac1d5e-d0bf-4e49-aabd-7a829148cb72",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb5374a0fe-7597-4421-b7d0-8d40a3d6a21a",
+   "title": "Diva",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "5374a0fe-7597-4421-b7d0-8d40a3d6a21a",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb60cdcca1-4155-468a-b9ab-c30fc0e9f647",
+   "title": "DERNIER RETRAIT (C&$ BY OCHO)",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "60cdcca1-4155-468a-b9ab-c30fc0e9f647",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb610e0c81-8609-4a85-a1e6-00c2dc7f3fc2",
+   "title": "Coffre-fort",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "610e0c81-8609-4a85-a1e6-00c2dc7f3fc2",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb61966f19-be3e-4796-b61b-5d179e2f12df",
+   "title": "DLB",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "61966f19-be3e-4796-b61b-5d179e2f12df",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb74b6d724-2964-4ba1-a1fe-b99d3bbfae90",
+   "title": "2 cl",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "74b6d724-2964-4ba1-a1fe-b99d3bbfae90",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb774b211c-5783-48eb-819e-7c38de215827",
+   "title": "Automatic",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "774b211c-5783-48eb-819e-7c38de215827",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb7c8ad6f7-d563-4717-8953-85b59e41d47d",
+   "title": "Dernier retrait",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "7c8ad6f7-d563-4717-8953-85b59e41d47d",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb7e12c55b-0bdb-4e29-b4d1-f4fa67bd2625",
+   "title": "Dis Leur",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "7e12c55b-0bdb-4e29-b4d1-f4fa67bd2625",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb83b963cb-2068-4263-afeb-72ab68a53f42",
+   "title": "Cigarette",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "83b963cb-2068-4263-afeb-72ab68a53f42",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb8d586242-0633-40a9-b441-bf480081d484",
+   "title": "13 Organisé",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "8d586242-0633-40a9-b441-bf480081d484",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb8ef3c308-1917-4cf4-ab1f-6b0ebb08fa59",
+   "title": "9113",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "8ef3c308-1917-4cf4-ab1f-6b0ebb08fa59",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbbbf8c01e-fa83-4c1f-8636-dc022f43945c",
+   "title": "De larmes et de sang REMIX",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "bbf8c01e-fa83-4c1f-8636-dc022f43945c",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbde4426d6-c521-4c6c-a9cb-8967dd6c8fe8",
+   "title": "Avengers",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "de4426d6-c521-4c6c-a9cb-8967dd6c8fe8",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbe8fa051a-32e5-4d5b-833c-7cae4cc8f371",
+   "title": "C'est la vie",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "e8fa051a-32e5-4d5b-833c-7cae4cc8f371",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbeb4cfdfe-57aa-4929-a88c-50e3c977e596",
+   "title": "Cursus",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "eb4cfdfe-57aa-4929-a88c-50e3c977e596",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb004d9da2-6e3b-47dd-9391-1d89fe20b0eb",
+   "title": "Goyard",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "004d9da2-6e3b-47dd-9391-1d89fe20b0eb",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb0a482527-b9cb-4579-ab1b-b2e3115bd310",
+   "title": "LA RUE SANS FOI NI LOI",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "0a482527-b9cb-4579-ab1b-b2e3115bd310",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb120145fc-3411-4d26-bdab-b79947140f97",
+   "title": "Genny & Ciro",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "120145fc-3411-4d26-bdab-b79947140f97",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb1308bdf8-0672-4785-a628-e3aebc459c81",
+   "title": "Innocents",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "1308bdf8-0672-4785-a628-e3aebc459c81",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb1c3b5571-127c-48bf-950f-be1243712b90",
+   "title": "John Lenon",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "1c3b5571-127c-48bf-950f-be1243712b90",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb1dbfcada-b38d-46b6-9631-abab88995a32",
+   "title": "Freestyle",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "1dbfcada-b38d-46b6-9631-abab88995a32",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb4025eea0-004f-4ade-8acc-f7ea09f14ba4",
+   "title": "Gamberge",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "4025eea0-004f-4ade-8acc-f7ea09f14ba4",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb4b4ae69b-f5ea-484e-a873-4982791a757f",
+   "title": "Kimono",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "4b4ae69b-f5ea-484e-a873-4982791a757f",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb5239f78c-3559-4968-9fc8-028072e3d947",
+   "title": "Gangrene",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "5239f78c-3559-4968-9fc8-028072e3d947",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb79946589-f6e6-41e2-992e-6df87ff617d6",
+   "title": "La danse des bandits",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "79946589-f6e6-41e2-992e-6df87ff617d6",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb801f0932-dddf-487a-a64c-ba3d34f9ee43",
+   "title": "Inédit Youtube",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "801f0932-dddf-487a-a64c-ba3d34f9ee43",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb9611b853-17f8-4f88-9a9d-3eb1dd9d001a",
+   "title": "J'perds le contrôle",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "9611b853-17f8-4f88-9a9d-3eb1dd9d001a",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbac0fe4f3-5368-404d-97f0-7cda7d715cda",
+   "title": "Freestyle choquant (2012)",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "ac0fe4f3-5368-404d-97f0-7cda7d715cda",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbad6e247d-13a1-4c1a-9a3a-6ab8e5ad510c",
+   "title": "Freestyle Booska Puto",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "ad6e247d-13a1-4c1a-9a3a-6ab8e5ad510c",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbaf4e4a97-8f2e-42f3-a938-b341f20270a6",
+   "title": "J'suis baisé",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "af4e4a97-8f2e-42f3-a938-b341f20270a6",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbb7a4839f-2185-4ffb-ad77-5412de5e3dfc",
+   "title": "Freestyle 2014",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "b7a4839f-2185-4ffb-ad77-5412de5e3dfc",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbbd846046-7904-49d9-873f-e06afcadf9d7",
+   "title": "Froid",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "bd846046-7904-49d9-873f-e06afcadf9d7",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbd702110f-3d5a-48b5-a412-bb217a7f5b4d",
+   "title": "Fais pas confiance",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "d702110f-3d5a-48b5-a412-bb217a7f5b4d",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbd70e3b3f-8291-496a-8bc4-880a7f535d5b",
+   "title": "Lampadaire",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "d70e3b3f-8291-496a-8bc4-880a7f535d5b",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbe2cc1486-7ecd-4e41-83a1-5f6391320282",
+   "title": "Laisse-les",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "e2cc1486-7ecd-4e41-83a1-5f6391320282",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbeb1ed865-0cd2-41a9-a8e1-2a1495dd5f41",
+   "title": "Je m' en saigne",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "eb1ed865-0cd2-41a9-a8e1-2a1495dd5f41",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbec0079bc-b426-4a57-9059-cc6d3be5d256",
+   "title": "L'errance",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "ec0079bc-b426-4a57-9059-cc6d3be5d256",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbfc1cadd6-946f-4f07-a0ec-f7fd996d2c15",
+   "title": "Freestyle Booska S'maine",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "fc1cadd6-946f-4f07-a0ec-f7fd996d2c15",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbfd81bb66-754a-40d2-8ca6-b2bea2684a8d",
+   "title": "La Belle Vie Remix",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "fd81bb66-754a-40d2-8ca6-b2bea2684a8d",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb05aca1d8-d506-452c-9309-715504098a98",
+   "title": "On y est",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "05aca1d8-d506-452c-9309-715504098a98",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb08c2f35f-26de-4401-9d87-59437190c916",
+   "title": "PITLAN",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "08c2f35f-26de-4401-9d87-59437190c916",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb1633afb2-5679-4376-b587-dc6d661d1775",
+   "title": "Que le doigt",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "1633afb2-5679-4376-b587-dc6d661d1775",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb19ccdbdf-e314-4a63-8287-d0c3f0520e99",
+   "title": "Mauvais Payeur",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "19ccdbdf-e314-4a63-8287-d0c3f0520e99",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb1f54079e-ce0e-41cb-bf86-0bed0775ad7d",
+   "title": "Massimo",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "1f54079e-ce0e-41cb-bf86-0bed0775ad7d",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb28e69b8a-c768-40a2-8f80-5bcafa8d0ec3",
+   "title": "Ma Baby",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "28e69b8a-c768-40a2-8f80-5bcafa8d0ec3",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb2d3e9b75-09e3-4484-88bc-bb30faf8c800",
+   "title": "OTLM",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "2d3e9b75-09e3-4484-88bc-bb30faf8c800",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb329d9239-4615-471a-bc4d-7416984a05a5",
+   "title": "On Fais pas ca Remix",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "329d9239-4615-471a-bc4d-7416984a05a5",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb3d22e0f1-20c1-4ffc-85c0-c374218691f3",
+   "title": "Ouvrez les yeux",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "3d22e0f1-20c1-4ffc-85c0-c374218691f3",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb4f2cf56d-5563-4630-801d-0ab639bfb0e4",
+   "title": "Paie moi ma drogue",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "4f2cf56d-5563-4630-801d-0ab639bfb0e4",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb81889b05-c742-4bd7-885b-5ab567f5826e",
+   "title": "Mon Frelo",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "81889b05-c742-4bd7-885b-5ab567f5826e",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb831ea26c-4aa9-49f5-85be-4a120272bd04",
+   "title": "Qu'à ma gueule",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "831ea26c-4aa9-49f5-85be-4a120272bd04",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb8cc24efe-2f1b-40e6-98ff-868c523338a0",
+   "title": "Mauvais",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "8cc24efe-2f1b-40e6-98ff-868c523338a0",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb92df009a-3f21-4ba0-bf59-e49f8567bda6",
+   "title": "Monde libre",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "92df009a-3f21-4ba0-bf59-e49f8567bda6",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mba01f0d1f-3468-4730-b937-e071072ac7ca",
+   "title": "Mathafack Ptit freestyle 2015",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "a01f0d1f-3468-4730-b937-e071072ac7ca",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mba30cbaec-c2d8-41b4-a5bf-a35a152aed92",
+   "title": "Mon frelo (A.W.A Gang remix)",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "a30cbaec-c2d8-41b4-a5bf-a35a152aed92",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mba7412a77-2076-439b-80be-506c9e5d7607",
+   "title": "Où sont les €",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "a7412a77-2076-439b-80be-506c9e5d7607",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbb274226e-d9e0-4c14-a8f4-bf8c791d9a9a",
+   "title": "Milliards",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "b274226e-d9e0-4c14-a8f4-bf8c791d9a9a",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbb67966cd-8f43-401f-80c8-b848520b119d",
+   "title": "Propre",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "b67966cd-8f43-401f-80c8-b848520b119d",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbdef9e913-997f-47b4-a80a-fe688cc3089c",
+   "title": "Mardi Graas",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "def9e913-997f-47b4-a80a-fe688cc3089c",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbe0dd24dc-2688-41c2-869f-97a1712fc446",
+   "title": "Maryline",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "e0dd24dc-2688-41c2-869f-97a1712fc446",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb10bd8c27-cf78-4a26-98b8-19d68ef5c3ac",
+   "title": "Rien de lavable",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "10bd8c27-cf78-4a26-98b8-19d68ef5c3ac",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb1a1c6bac-aac3-4f7c-8af6-ada10f2127f4",
+   "title": "Tu croyais qu'on dormait",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "1a1c6bac-aac3-4f7c-8af6-ada10f2127f4",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb31d16c55-2e17-41e4-a691-7b2d2c4ac9d3",
+   "title": "TITVS",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "31d16c55-2e17-41e4-a691-7b2d2c4ac9d3",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb44f4b038-016b-4010-81ee-9d96336e0b40",
+   "title": "XIIIMILESIV",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "44f4b038-016b-4010-81ee-9d96336e0b40",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb5903b199-8066-404f-ac9b-6cc741f3d6c8",
+   "title": "Tu fermerais ta gueules",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "5903b199-8066-404f-ac9b-6cc741f3d6c8",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb7b833d17-c5de-46e1-95c6-89f79c271ed1",
+   "title": "Un mal pour un bien",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "7b833d17-c5de-46e1-95c6-89f79c271ed1",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb83aa8a43-54a1-4ba4-b351-f5a2d18c7e4a",
+   "title": "Retour aux sources",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "83aa8a43-54a1-4ba4-b351-f5a2d18c7e4a",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mb93327936-85ff-44bb-8c49-dec0a3960063",
+   "title": "Spéciale",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "93327936-85ff-44bb-8c49-dec0a3960063",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mba563a23f-85d0-42e9-b7ff-7426b5cb2946",
+   "title": "Suspects",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "a563a23f-85d0-42e9-b7ff-7426b5cb2946",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  },
+  {
+   "id": "mbbd01ccfd-bfd4-42c5-a4bf-b8c8b14b1ad8",
+   "title": "Tony",
+   "artist": "SCH",
+   "album": null,
+   "albumType": "autre",
+   "releaseDate": null,
+   "cover": null,
+   "deezerId": null,
+   "appleId": null,
+   "mbid": "bd01ccfd-bfd4-42c5-a4bf-b8c8b14b1ad8",
+   "sources": [
+    "musicbrainz"
+   ],
+   "hasPreview": false,
+   "applePreview": null
+  }
+ ]
+}

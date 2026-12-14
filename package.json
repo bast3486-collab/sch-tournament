@@ -1,0 +1,13 @@
+{
+  "name": "sch-tournament",
+  "version": "1.0.0",
+  "description": "Tournoi et blind test sur la discographie de SCH ou n'importe quelle playlist Deezer publique",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

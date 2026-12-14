@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCH Tournament</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%230d0d0f'/><text x='16' y='22' font-size='14' text-anchor='middle' fill='%23c9a54c' font-family='Arial' font-weight='bold'>S</text></svg>">
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0b0b0d">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="SCH Tournament">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="top">
+  <a href="#" class="logo" id="homeLink"><span>SCH</span> TOURNAMENT</a>
+  <nav>
+    <button class="ghost" id="navBracket" hidden>Arbre</button>
+    <button class="ghost" id="navDuel" hidden>Duel</button>
+  </nav>
+</header>
+
+<main>
+  <!-- ACCUEIL -->
+  <section id="home" class="view">
+    <h1 class="hero"><span class="gold">SCH</span> Tournament</h1>
+    <p class="lead">Toute la discographie de SCH — albums, mixtapes, EP, singles, bonus et featurings — s'affronte en duels. Écoute les deux extraits, vote, et le meilleur morceau avance jusqu'à la finale.</p>
+    <div class="stats">
+      <div class="stat"><b id="statTotal">…</b><small>morceaux au catalogue</small></div>
+      <div class="stat"><b id="statPreview">…</b><small>avec extrait audio</small></div>
+      <div class="stat"><b id="statSources">…</b><small>sources croisées</small></div>
+    </div>
+    <p class="muted" id="catalogInfo">Chargement du catalogue…</p>
+    <div class="setup">
+      <h3 class="gold" style="margin-top:0">Jouer avec une playlist Deezer</h3>
+      <div class="actions" style="margin-top:0">
+        <input id="plUrl" style="flex:1;min-width:240px" value="https://link.deezer.com/s/35eAZiCjnRUQVtQaM5xK9" placeholder="Lien de playlist Deezer publique">
+        <button class="outline" id="plLoad">Charger la playlist</button>
+      </div>
+      <p class="muted small" id="plInfo">Ta playlist « SCH ❤️ » est préremplie. Tu peux coller n'importe quelle playlist Deezer publique.</p>
+      <div id="plModes" hidden>
+        <div class="modes">
+          <div class="mode">
+            <h4>🏆 Arbre de tournoi</h4>
+            <p class="muted small">Tous les morceaux s'affrontent en duels jusqu'au vainqueur.</p>
+            <button class="gold-btn" id="plBtn">Lancer le tournoi</button>
+          </div>
+          <div class="mode">
+            <h4>🎧 Blind test</h4>
+            <p class="muted small">Un extrait sans titre ni pochette : trouve le bon morceau parmi 4 propositions. Plus tu réponds vite, plus tu marques.</p>
+            <label class="small muted">Mode <select id="btMode">
+              <option value="classic">Classique — 4 propositions</option>
+              <option value="hardcore">🔥 Hardcore — taper le titre</option>
+            </select></label>
+            <label class="small muted">Questions <select id="btCount"></select></label>
+            <button class="gold-btn" id="btBtn">Lancer le blind test</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="setup">
+      <h3 class="gold" style="margin-top:0">Tournoi sur toute la discographie</h3>
+      <label>Participants
+        <select id="sizeSel"></select>
+      </label>
+      <div class="actions">
+        <button class="gold-btn" id="startBtn" disabled>Lancer un nouveau tournoi</button>
+        <button class="outline" id="resumeBtn" hidden>Reprendre ma progression</button>
+      </div>
+      <p class="muted small">Seuls les morceaux disposant d'un extrait officiel (Apple Music ou Deezer) participent, pour que chaque duel soit écoutable.</p>
+    </div>
+    <details class="catalog">
+      <summary>Parcourir le catalogue</summary>
+      <input id="catSearch" placeholder="Rechercher un titre, un album, un artiste…">
+      <div id="catList"></div>
+    </details>
+  </section>
+
+  <!-- DUEL -->
+  <section id="duel" class="view" hidden>
+    <div class="duel-head">
+      <div><span class="round" id="roundName"></span> · <span id="matchNum"></span></div>
+      <div class="muted small" id="progressText"></div>
+    </div>
+    <div class="bar"><div id="progressBar"></div></div>
+    <div class="cards">
+      <article class="card" id="cardA"></article>
+      <div class="vs">VS</div>
+      <article class="card" id="cardB"></article>
+    </div>
+    <div class="duel-foot">
+      <button class="ghost" id="undoBtn" disabled>↶ Annuler le dernier vote</button>
+      <button class="ghost" id="restartBtn2">Recommencer le tournoi</button>
+    </div>
+  </section>
+
+  <!-- BLIND TEST -->
+  <section id="blind" class="view" hidden>
+    <div class="duel-head">
+      <div><span class="round">Blind test</span> · <span id="btNum"></span> · <span class="muted" id="btLabel"></span></div>
+      <div class="score">Score : <b id="btScore">0</b></div>
+    </div>
+    <div class="bar"><div id="btBar"></div></div>
+    <div id="btStage"></div>
+    <div class="duel-foot">
+      <button class="ghost" id="btHome">Accueil</button>
+      <button class="ghost" id="btQuit">Abandonner la partie</button>
+    </div>
+  </section>
+
+  <!-- ARBRE -->
+  <section id="bracketView" class="view" hidden>
+    <h2>Arbre du tournoi</h2>
+    <div class="bracket" id="bracket"></div>
+  </section>
+
+  <!-- RÉSULTATS -->
+  <section id="results" class="view" hidden>
+    <p class="kicker">Vainqueur du tournoi</p>
+    <div class="winner" id="winnerCard"></div>
+    <h2>Parcours du vainqueur</h2>
+    <ol class="path" id="winnerPath"></ol>
+    <h2>Classement</h2>
+    <ol class="ranking" id="ranking"></ol>
+    <h2>Toutes les confrontations</h2>
+    <div id="allMatches"></div>
+    <h2>Arbre du tournoi</h2>
+    <div class="bracket" id="bracketFinal"></div>
+    <div class="actions center"><button class="gold-btn" id="restartBtn">Recommencer un tournoi</button></div>
+  </section>
+</main>
+<footer class="muted small">Métadonnées : Deezer, Apple Music, MusicBrainz · Extraits officiels de 30 s · Sans publicité</footer>
+<script src="/app.js"></script>
+</body>
+</html>
